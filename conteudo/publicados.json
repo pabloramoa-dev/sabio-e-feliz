@@ -3775,7 +3775,18 @@
    "compartilhamentos_por_1000_alcancados": 0.0,
    "coletado_em": "2026-11-27T23:05:03+00:00"
   },
-  "metricas_72h": null
+  "metricas_72h": {
+   "reach": 4,
+   "shares": 0,
+   "saved": 1,
+   "comments": 0,
+   "likes": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 7747,
+   "ig_reels_video_view_total_time": 46486,
+   "compartilhamentos_por_1000_alcancados": 0.0,
+   "coletado_em": "2026-11-29T21:58:22+00:00"
+  }
  },
  {
   "id": "EP-086",
@@ -3831,7 +3842,18 @@
    "codec_video": "h264",
    "codec_audio": "aac"
   },
-  "metricas_24h": null,
+  "metricas_24h": {
+   "reach": 10,
+   "shares": 0,
+   "saved": 1,
+   "comments": 0,
+   "likes": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 5502,
+   "ig_reels_video_view_total_time": 60529,
+   "compartilhamentos_por_1000_alcancados": 0.0,
+   "coletado_em": "2026-11-29T21:58:22+00:00"
+  },
   "metricas_72h": null
  },
  {
