@@ -1,7 +1,7 @@
 {
  "fonte": "João Ferreira de Almeida — domínio público (Open Bibles)",
  "aviso": "As explicações são paráfrases editoriais, não tradução nem comentário confessional.",
- "total": 96,
+ "total": 97,
  "carrosseis": [
   {
    "id": "CAR-001",
@@ -5214,6 +5214,60 @@
    "instagram_media_id": null,
    "criado_em": "2026-11-28T14:08:54+00:00",
    "produzido_em": "2026-11-28T14:12:39+00:00"
+  },
+  {
+   "id": "CAR-097",
+   "origem": "reserva",
+   "formato": "D",
+   "referencias": [
+    "PRO-28-11",
+    "PRO-28-12",
+    "PRO-28-14"
+   ],
+   "referencia_exibida": "Provérbios 28",
+   "capitulo": 28,
+   "texto_biblico": "O homem rico é sábio aos seus próprios olhos; mas o pobre que tem entendimento o esquadrinha.",
+   "versiculos": [
+    {
+     "referencia": "Provérbios 28:11",
+     "texto": "O homem rico é sábio aos seus próprios olhos; mas o pobre que tem entendimento o esquadrinha."
+    },
+    {
+     "referencia": "Provérbios 28:12",
+     "texto": "Quando os justos triunfam há grande, glória; mas quando os ímpios sobem, escondem-se os homens."
+    },
+    {
+     "referencia": "Provérbios 28:14",
+     "texto": "Feliz é o homem que teme ao Senhor continuamente; mas o que endurece o seu coração virá a cair no mal."
+    }
+   ],
+   "tema": "leitura",
+   "titulo": "Três de Provérbios 28",
+   "gancho": "Três versículos do mesmo capítulo, sem comentário. Só o texto.",
+   "pergunta": "Qual dos três você leva para hoje?",
+   "cta": "Leia Provérbios 28 inteiro hoje.",
+   "rosto": "assets/marca/sabio-rosto.png",
+   "arquivos": [
+    "carrosseis/CAR-097/CAR-097-01.jpg",
+    "carrosseis/CAR-097/CAR-097-02.jpg",
+    "carrosseis/CAR-097/CAR-097-03.jpg",
+    "carrosseis/CAR-097/CAR-097-04.jpg",
+    "carrosseis/CAR-097/CAR-097-05.jpg"
+   ],
+   "sha256": {
+    "carrosseis/CAR-097/CAR-097-01.jpg": "4f6b903509babf31fb69a866fbf80fed346a3602fe9d00bcdf2f5a0b29519433",
+    "carrosseis/CAR-097/CAR-097-02.jpg": "2ccebd94f2c5585cc69bf8304bb71c5a89431fbeceb5f408c5acc137de1db9df",
+    "carrosseis/CAR-097/CAR-097-03.jpg": "ca3916ba86e04ab42bd7419fcc1b718d99a0ff07d4afc5db32987abfddda81ac",
+    "carrosseis/CAR-097/CAR-097-04.jpg": "4afb15d151e4c774a7332b897e84949fb41a29ae3c5188b3c9734df321b97dd6",
+    "carrosseis/CAR-097/CAR-097-05.jpg": "293a8faaa4c848f324d7be368d6c23d8984da9c19ac6311a0a414587337cb7a4"
+   },
+   "status": "aprovado",
+   "aprovado_por": "automatico",
+   "aprovado_em": "2026-11-29T14:15:42+00:00",
+   "publicado_em": null,
+   "instagram_media_id": null,
+   "criado_em": "2026-11-29T14:11:55+00:00",
+   "produzido_em": "2026-11-29T14:15:42+00:00"
   }
  ]
 }

@@ -3395,5 +3395,43 @@
    "created_at": "2026-11-28T14:12:38.106412+00:00"
   },
   "renderizador": "hyperframes"
+ },
+ {
+  "id": "EP-108",
+  "origem": "reserva",
+  "referencias": [
+   "PRO-14-30"
+  ],
+  "referencia_exibida": "Provérbios 14:30",
+  "texto_biblico": "O coração tranqüilo é a vida da carne; a inveja, porém, é a podridão dos ossos.",
+  "formato": "B",
+  "tema": "caráter",
+  "titulo": "A rolagem infinita",
+  "gancho": "Você já saiu do celular mais triste do que entrou?",
+  "reflexao": "Uma pessoa próxima consegue uma promoção e você percebe uma pontinha de inveja. A conquista dela parece diminuir a sua, mesmo que não tenha tirado nada de você.",
+  "aplicacao": "Parabenize com sinceridade e volte a atenção para suas próprias metas. O sucesso dos outros não precisa se tornar uma derrota sua.",
+  "cta": "Manda pra quem precisa se lembrar do próprio valor.",
+  "cta_tipo": "envio",
+  "arquivo": "reels/EP-108.mp4",
+  "duracao_s": 32.8,
+  "sha256": "59b37c262a12cda0f47aed61e341e0d34c678e0803fe9838fb98b60c256e0ac5",
+  "status": "aprovado",
+  "aprovado_por": "automatico",
+  "aprovado_em": "2026-11-29T14:15:42+00:00",
+  "prioridade": 50,
+  "publicado_em": null,
+  "instagram_media_id": null,
+  "criado_em": "2026-11-29T14:11:55+00:00",
+  "estilo": "aplicado_v1",
+  "curto": false,
+  "variante_aplicada": 1,
+  "render_receipt": {
+   "version": "cross-channel-2026-10-20-v1",
+   "engine_sha256": "bcb0c3dba29b6a4107b02273b5a494e74551e0457cd6172a36e8e0892b7346b6",
+   "editorial_sha256": "408f1c753afc985b395489a8f05253667ccc9eb30f5e140385e74dd6b7df7017",
+   "video_sha256": "59b37c262a12cda0f47aed61e341e0d34c678e0803fe9838fb98b60c256e0ac5",
+   "created_at": "2026-11-29T14:15:40.882292+00:00"
+  },
+  "renderizador": "hyperframes"
  }
 ]
