@@ -1,7 +1,7 @@
 {
  "fonte": "João Ferreira de Almeida — domínio público (Open Bibles)",
  "aviso": "As explicações são paráfrases editoriais, não tradução nem comentário confessional.",
- "total": 97,
+ "total": 98,
  "carrosseis": [
   {
    "id": "CAR-001",
@@ -5268,6 +5268,60 @@
    "instagram_media_id": null,
    "criado_em": "2026-11-29T14:11:55+00:00",
    "produzido_em": "2026-11-29T14:15:42+00:00"
+  },
+  {
+   "id": "CAR-098",
+   "origem": "reserva",
+   "formato": "D",
+   "referencias": [
+    "PRO-15-10",
+    "PRO-15-12",
+    "PRO-15-21"
+   ],
+   "referencia_exibida": "Provérbios 15",
+   "capitulo": 15,
+   "texto_biblico": "Há disciplina severa para o que abandona a vereda; e o que aborrece a repreensão morrerá.",
+   "versiculos": [
+    {
+     "referencia": "Provérbios 15:10",
+     "texto": "Há disciplina severa para o que abandona a vereda; e o que aborrece a repreensão morrerá."
+    },
+    {
+     "referencia": "Provérbios 15:12",
+     "texto": "O escarnecedor não gosta daquele que o repreende; não irá ter com os sábios."
+    },
+    {
+     "referencia": "Provérbios 15:21",
+     "texto": "A estultícia é alegria para o insensato; mas o homem de entendimento anda retamente."
+    }
+   ],
+   "tema": "leitura",
+   "titulo": "Três de Provérbios 15",
+   "gancho": "Três versículos do mesmo capítulo, sem comentário. Só o texto.",
+   "pergunta": "Qual dos três você leva para hoje?",
+   "cta": "Leia Provérbios 15 inteiro hoje.",
+   "rosto": "assets/marca/sabio-rosto.png",
+   "arquivos": [
+    "carrosseis/CAR-098/CAR-098-01.jpg",
+    "carrosseis/CAR-098/CAR-098-02.jpg",
+    "carrosseis/CAR-098/CAR-098-03.jpg",
+    "carrosseis/CAR-098/CAR-098-04.jpg",
+    "carrosseis/CAR-098/CAR-098-05.jpg"
+   ],
+   "sha256": {
+    "carrosseis/CAR-098/CAR-098-01.jpg": "e75d71a57cf9dd98fc3e294f872143c566c0e8fa932685492103bfbbf18d3686",
+    "carrosseis/CAR-098/CAR-098-02.jpg": "f5f694ca39f98389d7f9a1e37d17a16b49022636ae38ef9e4290153275bdc6ea",
+    "carrosseis/CAR-098/CAR-098-03.jpg": "59ba532e45ee9043937aec640d5fc677b3b27cb5a91de0537a32e394d00b486d",
+    "carrosseis/CAR-098/CAR-098-04.jpg": "b1591f249cfc0e43f0d97c536250062d9047a214b20dccbd8b777eb6fbb7cb89",
+    "carrosseis/CAR-098/CAR-098-05.jpg": "67b10f514361e672325306b8b133ade0d46f535854feb9e407ddff300784f0c5"
+   },
+   "status": "aprovado",
+   "aprovado_por": "automatico",
+   "aprovado_em": "2026-11-30T16:55:00+00:00",
+   "publicado_em": null,
+   "instagram_media_id": null,
+   "criado_em": "2026-11-30T16:51:11+00:00",
+   "produzido_em": "2026-11-30T16:55:00+00:00"
   }
  ]
 }
