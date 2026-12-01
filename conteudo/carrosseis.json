@@ -1,7 +1,7 @@
 {
  "fonte": "João Ferreira de Almeida — domínio público (Open Bibles)",
  "aviso": "As explicações são paráfrases editoriais, não tradução nem comentário confessional.",
- "total": 98,
+ "total": 99,
  "carrosseis": [
   {
    "id": "CAR-001",
@@ -5322,6 +5322,60 @@
    "instagram_media_id": null,
    "criado_em": "2026-11-30T16:51:11+00:00",
    "produzido_em": "2026-11-30T16:55:00+00:00"
+  },
+  {
+   "id": "CAR-099",
+   "origem": "reserva",
+   "formato": "D",
+   "referencias": [
+    "PRO-31-21",
+    "PRO-31-22",
+    "PRO-31-25"
+   ],
+   "referencia_exibida": "Provérbios 31",
+   "capitulo": 31,
+   "texto_biblico": "Lâmede. Não tem medo da neve pela sua família; pois todos os da sua casa estão vestidos de escarlate.",
+   "versiculos": [
+    {
+     "referencia": "Provérbios 31:21",
+     "texto": "Lâmede. Não tem medo da neve pela sua família; pois todos os da sua casa estão vestidos de escarlate."
+    },
+    {
+     "referencia": "Provérbios 31:22",
+     "texto": "Meme. Faz para si cobertas; de linho fino e de púrpura é o seu vestido."
+    },
+    {
+     "referencia": "Provérbios 31:25",
+     "texto": "Aine. A força e a dignidade são os seus vestidos; e ri-se do tempo vindouro."
+    }
+   ],
+   "tema": "leitura",
+   "titulo": "Três de Provérbios 31",
+   "gancho": "Três versículos do mesmo capítulo, sem comentário. Só o texto.",
+   "pergunta": "Qual dos três você leva para hoje?",
+   "cta": "Leia Provérbios 31 inteiro hoje.",
+   "rosto": "assets/marca/sabio-rosto.png",
+   "arquivos": [
+    "carrosseis/CAR-099/CAR-099-01.jpg",
+    "carrosseis/CAR-099/CAR-099-02.jpg",
+    "carrosseis/CAR-099/CAR-099-03.jpg",
+    "carrosseis/CAR-099/CAR-099-04.jpg",
+    "carrosseis/CAR-099/CAR-099-05.jpg"
+   ],
+   "sha256": {
+    "carrosseis/CAR-099/CAR-099-01.jpg": "895ff72473ae5043545e6e233bc9c42d3cd6917f05ec5534515495e981c010d3",
+    "carrosseis/CAR-099/CAR-099-02.jpg": "095e7d8b6a828dfb9ede04fc30228825c4e1da3f51a08017e4f49147ad7174e9",
+    "carrosseis/CAR-099/CAR-099-03.jpg": "8023cae79cf3ae9d0d7376b86564d6e2459384512b018dde29e6de89176ddee6",
+    "carrosseis/CAR-099/CAR-099-04.jpg": "df496a01b5cab505593f3a52ac39e6e6d4c387c0ace213f7bc22b7486e1c444f",
+    "carrosseis/CAR-099/CAR-099-05.jpg": "9bc61be2f17e7f1cd80dd8cc8dc7164cbfc4f2e42a03fc185e23dd062daeb3eb"
+   },
+   "status": "aprovado",
+   "aprovado_por": "automatico",
+   "aprovado_em": "2026-12-01T23:47:26+00:00",
+   "publicado_em": null,
+   "instagram_media_id": null,
+   "criado_em": "2026-12-01T23:47:24+00:00",
+   "produzido_em": "2026-12-01T23:47:26+00:00"
   }
  ]
 }
