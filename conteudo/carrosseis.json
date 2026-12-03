@@ -1,7 +1,7 @@
 {
  "fonte": "João Ferreira de Almeida — domínio público (Open Bibles)",
  "aviso": "As explicações são paráfrases editoriais, não tradução nem comentário confessional.",
- "total": 99,
+ "total": 100,
  "carrosseis": [
   {
    "id": "CAR-001",
@@ -5376,6 +5376,60 @@
    "instagram_media_id": null,
    "criado_em": "2026-12-01T23:47:24+00:00",
    "produzido_em": "2026-12-01T23:47:26+00:00"
+  },
+  {
+   "id": "CAR-100",
+   "origem": "reserva",
+   "formato": "D",
+   "referencias": [
+    "PRO-09-09",
+    "PRO-09-10",
+    "PRO-09-12"
+   ],
+   "referencia_exibida": "Provérbios 9",
+   "capitulo": 9,
+   "texto_biblico": "Instrui ao sábio, e ele se fará mais, sábio; ensina ao justo, e ele crescerá em entendimento.",
+   "versiculos": [
+    {
+     "referencia": "Provérbios 9:9",
+     "texto": "Instrui ao sábio, e ele se fará mais, sábio; ensina ao justo, e ele crescerá em entendimento."
+    },
+    {
+     "referencia": "Provérbios 9:10",
+     "texto": "O temor do Senhor é o princípio sabedoria; e o conhecimento do Santo é o entendimento."
+    },
+    {
+     "referencia": "Provérbios 9:12",
+     "texto": "Se fores sábio, para ti mesmo o serás; e, se fores escarnecedor, tu só o suportarás."
+    }
+   ],
+   "tema": "leitura",
+   "titulo": "Três de Provérbios 9",
+   "gancho": "Três versículos do mesmo capítulo, sem comentário. Só o texto.",
+   "pergunta": "Qual dos três você leva para hoje?",
+   "cta": "Leia Provérbios 9 inteiro hoje.",
+   "rosto": "assets/marca/sabio-rosto.png",
+   "arquivos": [
+    "carrosseis/CAR-100/CAR-100-01.jpg",
+    "carrosseis/CAR-100/CAR-100-02.jpg",
+    "carrosseis/CAR-100/CAR-100-03.jpg",
+    "carrosseis/CAR-100/CAR-100-04.jpg",
+    "carrosseis/CAR-100/CAR-100-05.jpg"
+   ],
+   "sha256": {
+    "carrosseis/CAR-100/CAR-100-01.jpg": "c5f6b2e451f02fdcd1ef61ec331fc4d9ce6001557a7ed455e55039c0be661671",
+    "carrosseis/CAR-100/CAR-100-02.jpg": "c04da49afdb39a5e503ce2079478fce88440992b948492985d65d346215ed2c8",
+    "carrosseis/CAR-100/CAR-100-03.jpg": "e506f4a91ab6db1060a5f424f5faac5f2d3315a481099244ab0ad679a59f7ddf",
+    "carrosseis/CAR-100/CAR-100-04.jpg": "6f3356eda16d1bec920fa3927a1329443adcc2265c60feb670dd6705b1fe8498",
+    "carrosseis/CAR-100/CAR-100-05.jpg": "5788599951e2049af42f0d89014dbfbb868b3055137c17102d06b899b40ea8e1"
+   },
+   "status": "aprovado",
+   "aprovado_por": "automatico",
+   "aprovado_em": "2026-12-03T04:54:42+00:00",
+   "publicado_em": null,
+   "instagram_media_id": null,
+   "criado_em": "2026-12-03T04:54:40+00:00",
+   "produzido_em": "2026-12-03T04:54:41+00:00"
   }
  ]
 }
