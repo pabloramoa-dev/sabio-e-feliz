@@ -3910,6 +3910,17 @@
    "compartilhamentos_por_1000_alcancados": 0.0,
    "coletado_em": "2026-12-01T05:18:53+00:00"
   },
-  "metricas_72h": null
+  "metricas_72h": {
+   "reach": 124,
+   "shares": 0,
+   "saved": 2,
+   "comments": 0,
+   "likes": 13,
+   "total_interactions": 15,
+   "ig_reels_avg_watch_time": 7676,
+   "ig_reels_video_view_total_time": 959610,
+   "compartilhamentos_por_1000_alcancados": 0.0,
+   "coletado_em": "2026-12-03T16:57:54+00:00"
+  }
  }
 ]
