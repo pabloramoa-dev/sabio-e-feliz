@@ -1,7 +1,7 @@
 {
  "fonte": "João Ferreira de Almeida — domínio público (Open Bibles)",
  "aviso": "As explicações são paráfrases editoriais, não tradução nem comentário confessional.",
- "total": 100,
+ "total": 103,
  "carrosseis": [
   {
    "id": "CAR-001",
@@ -5430,6 +5430,168 @@
    "instagram_media_id": null,
    "criado_em": "2026-12-03T04:54:40+00:00",
    "produzido_em": "2026-12-03T04:54:41+00:00"
+  },
+  {
+   "id": "CAR-101",
+   "origem": "reserva",
+   "formato": "D",
+   "referencias": [
+    "PRO-12-04",
+    "PRO-12-05",
+    "PRO-12-10"
+   ],
+   "referencia_exibida": "Provérbios 12",
+   "capitulo": 12,
+   "texto_biblico": "A mulher virtuosa é a coroa do seu marido; porém a que procede vergonhosamente é como apodrecimento nos seus ossos.",
+   "versiculos": [
+    {
+     "referencia": "Provérbios 12:4",
+     "texto": "A mulher virtuosa é a coroa do seu marido; porém a que procede vergonhosamente é como apodrecimento nos seus ossos."
+    },
+    {
+     "referencia": "Provérbios 12:5",
+     "texto": "Os pensamentos do justo são retos; mas os conselhos do ímpio são falsos."
+    },
+    {
+     "referencia": "Provérbios 12:10",
+     "texto": "O justo olha pela vida dos seus animais; porém as entranhas dos ímpios são crueis."
+    }
+   ],
+   "tema": "leitura",
+   "titulo": "Três de Provérbios 12",
+   "gancho": "Três versículos do mesmo capítulo, sem comentário. Só o texto.",
+   "pergunta": "Qual dos três você leva para hoje?",
+   "cta": "Leia Provérbios 12 inteiro hoje.",
+   "rosto": "assets/marca/sabio-rosto.png",
+   "arquivos": [
+    "carrosseis/CAR-101/CAR-101-01.jpg",
+    "carrosseis/CAR-101/CAR-101-02.jpg",
+    "carrosseis/CAR-101/CAR-101-03.jpg",
+    "carrosseis/CAR-101/CAR-101-04.jpg",
+    "carrosseis/CAR-101/CAR-101-05.jpg"
+   ],
+   "sha256": {
+    "carrosseis/CAR-101/CAR-101-01.jpg": "b0ae2e09e0a672dd6d04d366b2d3061f21f83c6750367654fda9f319b09087b4",
+    "carrosseis/CAR-101/CAR-101-02.jpg": "966c7d089c3858fc7ae7d53e506822381b30d1036e4874a2c4d8a8729bb01b2d",
+    "carrosseis/CAR-101/CAR-101-03.jpg": "5989bcc4de0d17bd4571f4f7c46820dccbda969d22280690f1e6fab4f206a3d0",
+    "carrosseis/CAR-101/CAR-101-04.jpg": "2d3a8f383e34e66a0e3b81e8b41783f0342c066853be4319ce90464d455f438e",
+    "carrosseis/CAR-101/CAR-101-05.jpg": "49da4a0e6331d6ea01e82267fbeba4d5968e246110e2b3af960555129f293b95"
+   },
+   "status": "aprovado",
+   "aprovado_por": "automatico",
+   "aprovado_em": "2026-12-05T14:16:53+00:00",
+   "publicado_em": null,
+   "instagram_media_id": null,
+   "criado_em": "2026-12-05T14:16:49+00:00",
+   "produzido_em": "2026-12-05T14:16:51+00:00"
+  },
+  {
+   "id": "CAR-102",
+   "origem": "reserva",
+   "formato": "D",
+   "referencias": [
+    "PRO-03-05",
+    "PRO-03-17",
+    "PRO-03-33"
+   ],
+   "referencia_exibida": "Provérbios 3",
+   "capitulo": 3,
+   "texto_biblico": "Confia no Senhor de todo o teu coração, e não te estribes no teu próprio entendimento.",
+   "versiculos": [
+    {
+     "referencia": "Provérbios 3:5",
+     "texto": "Confia no Senhor de todo o teu coração, e não te estribes no teu próprio entendimento."
+    },
+    {
+     "referencia": "Provérbios 3:17",
+     "texto": "Os seus caminhos são caminhos de delícias, e todas as suas veredas são paz."
+    },
+    {
+     "referencia": "Provérbios 3:33",
+     "texto": "A maldição do Senhor habita na casa do ímpio, mas ele abençoa a habitação dos justos."
+    }
+   ],
+   "tema": "leitura",
+   "titulo": "Três de Provérbios 3",
+   "gancho": "Três versículos do mesmo capítulo, sem comentário. Só o texto.",
+   "pergunta": "Qual dos três você leva para hoje?",
+   "cta": "Leia Provérbios 3 inteiro hoje.",
+   "rosto": "assets/marca/sabio-rosto.png",
+   "arquivos": [
+    "carrosseis/CAR-102/CAR-102-01.jpg",
+    "carrosseis/CAR-102/CAR-102-02.jpg",
+    "carrosseis/CAR-102/CAR-102-03.jpg",
+    "carrosseis/CAR-102/CAR-102-04.jpg",
+    "carrosseis/CAR-102/CAR-102-05.jpg"
+   ],
+   "sha256": {
+    "carrosseis/CAR-102/CAR-102-01.jpg": "5c3b8c90fb18dedf522d43aed158fcb7628aa14455fa3307d439b6ca80eb82e3",
+    "carrosseis/CAR-102/CAR-102-02.jpg": "f0ff9fc9cb1175b53f88af9877221d526278b196499d2a744af4792add79e829",
+    "carrosseis/CAR-102/CAR-102-03.jpg": "3e21fc9e12a481604f9d58478902763b5508e7e7f0e37d182fb7b9992f6467df",
+    "carrosseis/CAR-102/CAR-102-04.jpg": "fa825accc2afde306e45665293cd4410371294e6f4c003eddaa11885ca501997",
+    "carrosseis/CAR-102/CAR-102-05.jpg": "220a8e55979c4c5d14a1887b3cfdc59bcb772134972672a80b17355fbf59ac33"
+   },
+   "status": "aprovado",
+   "aprovado_por": "automatico",
+   "aprovado_em": "2026-12-05T14:16:53+00:00",
+   "publicado_em": null,
+   "instagram_media_id": null,
+   "criado_em": "2026-12-05T14:16:49+00:00",
+   "produzido_em": "2026-12-05T14:16:52+00:00"
+  },
+  {
+   "id": "CAR-103",
+   "origem": "reserva",
+   "formato": "D",
+   "referencias": [
+    "PRO-13-07",
+    "PRO-13-11",
+    "PRO-13-17"
+   ],
+   "referencia_exibida": "Provérbios 13",
+   "capitulo": 13,
+   "texto_biblico": "Há quem se faça rico, não tendo coisa alguma; e quem se faça pobre, tendo grande riqueza.",
+   "versiculos": [
+    {
+     "referencia": "Provérbios 13:7",
+     "texto": "Há quem se faça rico, não tendo coisa alguma; e quem se faça pobre, tendo grande riqueza."
+    },
+    {
+     "referencia": "Provérbios 13:11",
+     "texto": "A riqueza adquirida às pressas diminuira; mas quem a ajunta pouco a pouco terá aumento."
+    },
+    {
+     "referencia": "Provérbios 13:17",
+     "texto": "O mensageiro perverso faz cair no mal; mas o embaixador fiel traz saúde."
+    }
+   ],
+   "tema": "leitura",
+   "titulo": "Três de Provérbios 13",
+   "gancho": "Três versículos do mesmo capítulo, sem comentário. Só o texto.",
+   "pergunta": "Qual dos três você leva para hoje?",
+   "cta": "Leia Provérbios 13 inteiro hoje.",
+   "rosto": "assets/marca/sabio-rosto.png",
+   "arquivos": [
+    "carrosseis/CAR-103/CAR-103-01.jpg",
+    "carrosseis/CAR-103/CAR-103-02.jpg",
+    "carrosseis/CAR-103/CAR-103-03.jpg",
+    "carrosseis/CAR-103/CAR-103-04.jpg",
+    "carrosseis/CAR-103/CAR-103-05.jpg"
+   ],
+   "sha256": {
+    "carrosseis/CAR-103/CAR-103-01.jpg": "7da34704b5f07436e5ba82a727630100d305a8133b2e8e3b99f8244f270eed54",
+    "carrosseis/CAR-103/CAR-103-02.jpg": "934a6eb5d83f84353e5020892c7453a4d54442b1c5d33e622c7fbf4d021c760b",
+    "carrosseis/CAR-103/CAR-103-03.jpg": "156d480ff11fff16abe680e37a65167627dddaa604a7e76625dc68147add93d4",
+    "carrosseis/CAR-103/CAR-103-04.jpg": "3901c0b3fa75ea3b694ca19605d2515e2fe6a337860dc5dbfb7be554b5db55f9",
+    "carrosseis/CAR-103/CAR-103-05.jpg": "a9f9f5998722140b96b8aba2bcbfc75cb9e4c730350badfb05a8ebfc216f07ab"
+   },
+   "status": "aprovado",
+   "aprovado_por": "automatico",
+   "aprovado_em": "2026-12-05T14:16:53+00:00",
+   "publicado_em": null,
+   "instagram_media_id": null,
+   "criado_em": "2026-12-05T14:16:49+00:00",
+   "produzido_em": "2026-12-05T14:16:53+00:00"
   }
  ]
 }
