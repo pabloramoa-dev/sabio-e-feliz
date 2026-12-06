@@ -11,13 +11,18 @@ SEGMENTOS = [
 ]
 
 
-def convite(item):
+def _convite_original(item):
     if item.get("estilo") == "aplicado_v1":
         return str(item["cta"]).strip()
     tema = item.get("tema")
     if tema and tema != "leitura":
         return f"Manda pra quem conversou com você sobre {tema}."
     return "Manda pra quem lê Provérbios com você."
+
+
+def convite(item):
+    pergunta = str(item.get("pergunta") or "Como você aplica este versículo no seu dia a dia?").strip()
+    return _convite_original(item) + " " + pergunta + " Responda nos comentários."
 
 
 def montar(item: dict) -> list[dict]:
