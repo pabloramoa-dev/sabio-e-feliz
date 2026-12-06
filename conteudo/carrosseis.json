@@ -1,7 +1,7 @@
 {
  "fonte": "João Ferreira de Almeida — domínio público (Open Bibles)",
  "aviso": "As explicações são paráfrases editoriais, não tradução nem comentário confessional.",
- "total": 103,
+ "total": 104,
  "carrosseis": [
   {
    "id": "CAR-001",
@@ -5592,6 +5592,60 @@
    "instagram_media_id": null,
    "criado_em": "2026-12-05T14:16:49+00:00",
    "produzido_em": "2026-12-05T14:16:53+00:00"
+  },
+  {
+   "id": "CAR-104",
+   "origem": "reserva",
+   "formato": "D",
+   "referencias": [
+    "PRO-07-20",
+    "PRO-07-21",
+    "PRO-07-23"
+   ],
+   "referencia_exibida": "Provérbios 7",
+   "capitulo": 7,
+   "texto_biblico": "um saquitel de dinheiro levou na mão; só lá para o dia da lua cheia voltará para casa.",
+   "versiculos": [
+    {
+     "referencia": "Provérbios 7:20",
+     "texto": "um saquitel de dinheiro levou na mão; só lá para o dia da lua cheia voltará para casa."
+    },
+    {
+     "referencia": "Provérbios 7:21",
+     "texto": "Ela o faz ceder com a multidão das suas palavras sedutoras, com as lisonjas dos seus lábios o arrasta."
+    },
+    {
+     "referencia": "Provérbios 7:23",
+     "texto": "até que uma flecha lhe atravesse o fígado, como a ave que se apressa para o laço, sem saber que está armado contra a sua vida."
+    }
+   ],
+   "tema": "leitura",
+   "titulo": "Três de Provérbios 7",
+   "gancho": "Três versículos do mesmo capítulo, sem comentário. Só o texto.",
+   "pergunta": "Qual dos três você leva para hoje?",
+   "cta": "Leia Provérbios 7 inteiro hoje.",
+   "rosto": "assets/marca/sabio-rosto.png",
+   "arquivos": [
+    "carrosseis/CAR-104/CAR-104-01.jpg",
+    "carrosseis/CAR-104/CAR-104-02.jpg",
+    "carrosseis/CAR-104/CAR-104-03.jpg",
+    "carrosseis/CAR-104/CAR-104-04.jpg",
+    "carrosseis/CAR-104/CAR-104-05.jpg"
+   ],
+   "sha256": {
+    "carrosseis/CAR-104/CAR-104-01.jpg": "ab018842445b0eafcb98a5ae5f5cc942f61d7a6a78519e32f07be2813370ae38",
+    "carrosseis/CAR-104/CAR-104-02.jpg": "dd8979fa381aa68d8d0d360ee4f05243b74b74dfb454371855cd7d4b06331d7b",
+    "carrosseis/CAR-104/CAR-104-03.jpg": "b313cb23c1469788a008d05ab1a4178bf9d6ac2718c296dcb6c394c8c0e980f1",
+    "carrosseis/CAR-104/CAR-104-04.jpg": "11bba3d479a60310443fa77b830ff7a5ef21a696e88e5bb01a0ba070367497e8",
+    "carrosseis/CAR-104/CAR-104-05.jpg": "5ef748176e4cbd08d7a01de1837735a5e682ab03f0dae35d3909cc6ee62cdc29"
+   },
+   "status": "aprovado",
+   "aprovado_por": "automatico",
+   "aprovado_em": "2026-12-06T14:22:41+00:00",
+   "publicado_em": null,
+   "instagram_media_id": null,
+   "criado_em": "2026-12-06T14:22:40+00:00",
+   "produzido_em": "2026-12-06T14:22:41+00:00"
   }
  ]
 }
