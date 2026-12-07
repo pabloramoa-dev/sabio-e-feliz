@@ -1,7 +1,7 @@
 {
  "fonte": "João Ferreira de Almeida — domínio público (Open Bibles)",
  "aviso": "As explicações são paráfrases editoriais, não tradução nem comentário confessional.",
- "total": 104,
+ "total": 105,
  "carrosseis": [
   {
    "id": "CAR-001",
@@ -5646,6 +5646,60 @@
    "instagram_media_id": null,
    "criado_em": "2026-12-06T14:22:40+00:00",
    "produzido_em": "2026-12-06T14:22:41+00:00"
+  },
+  {
+   "id": "CAR-105",
+   "origem": "reserva",
+   "formato": "D",
+   "referencias": [
+    "PRO-15-28",
+    "PRO-15-31",
+    "PRO-15-32"
+   ],
+   "referencia_exibida": "Provérbios 15",
+   "capitulo": 15,
+   "texto_biblico": "O coração do justo medita no que há de responder; mas a boca dos ímpios derrama coisas más.",
+   "versiculos": [
+    {
+     "referencia": "Provérbios 15:28",
+     "texto": "O coração do justo medita no que há de responder; mas a boca dos ímpios derrama coisas más."
+    },
+    {
+     "referencia": "Provérbios 15:31",
+     "texto": "O ouvido que escuta a advertência da vida terá a sua morada entre os sábios."
+    },
+    {
+     "referencia": "Provérbios 15:32",
+     "texto": "Quem rejeita a correção menospreza a sua alma; mas aquele que escuta a advertência adquire entendimento."
+    }
+   ],
+   "tema": "leitura",
+   "titulo": "Três de Provérbios 15",
+   "gancho": "Três versículos do mesmo capítulo, sem comentário. Só o texto.",
+   "pergunta": "Qual dos três você leva para hoje?",
+   "cta": "Leia Provérbios 15 inteiro hoje.",
+   "rosto": "assets/marca/sabio-rosto.png",
+   "arquivos": [
+    "carrosseis/CAR-105/CAR-105-01.jpg",
+    "carrosseis/CAR-105/CAR-105-02.jpg",
+    "carrosseis/CAR-105/CAR-105-03.jpg",
+    "carrosseis/CAR-105/CAR-105-04.jpg",
+    "carrosseis/CAR-105/CAR-105-05.jpg"
+   ],
+   "sha256": {
+    "carrosseis/CAR-105/CAR-105-01.jpg": "e75d71a57cf9dd98fc3e294f872143c566c0e8fa932685492103bfbbf18d3686",
+    "carrosseis/CAR-105/CAR-105-02.jpg": "2bed180ecc86aabc40ad4c18eef8b6f30d354eca967cb2a501c6d2057026c03e",
+    "carrosseis/CAR-105/CAR-105-03.jpg": "6856c8d66485e8932a2d14486da78639de78c9d23b650d95ebd0896033126497",
+    "carrosseis/CAR-105/CAR-105-04.jpg": "0c2ff4bb68f3ae73b24205ce889e1c7aa7d6f015c74ad11477392031e6d91d4a",
+    "carrosseis/CAR-105/CAR-105-05.jpg": "67b10f514361e672325306b8b133ade0d46f535854feb9e407ddff300784f0c5"
+   },
+   "status": "aprovado",
+   "aprovado_por": "automatico",
+   "aprovado_em": "2026-12-07T16:55:57+00:00",
+   "publicado_em": null,
+   "instagram_media_id": null,
+   "criado_em": "2026-12-07T16:55:56+00:00",
+   "produzido_em": "2026-12-07T16:55:57+00:00"
   }
  ]
 }
