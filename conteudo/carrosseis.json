@@ -1,7 +1,7 @@
 {
  "fonte": "João Ferreira de Almeida — domínio público (Open Bibles)",
  "aviso": "As explicações são paráfrases editoriais, não tradução nem comentário confessional.",
- "total": 105,
+ "total": 106,
  "carrosseis": [
   {
    "id": "CAR-001",
@@ -5700,6 +5700,60 @@
    "instagram_media_id": null,
    "criado_em": "2026-12-07T16:55:56+00:00",
    "produzido_em": "2026-12-07T16:55:57+00:00"
+  },
+  {
+   "id": "CAR-106",
+   "origem": "reserva",
+   "formato": "D",
+   "referencias": [
+    "PRO-21-03",
+    "PRO-21-05",
+    "PRO-21-20"
+   ],
+   "referencia_exibida": "Provérbios 21",
+   "capitulo": 21,
+   "texto_biblico": "Fazer justiça e julgar com retidão é mais aceitável ao Senhor do que oferecer-lhe sacrifício.",
+   "versiculos": [
+    {
+     "referencia": "Provérbios 21:3",
+     "texto": "Fazer justiça e julgar com retidão é mais aceitável ao Senhor do que oferecer-lhe sacrifício."
+    },
+    {
+     "referencia": "Provérbios 21:5",
+     "texto": "Os planos do diligente conduzem à abundância; mas todo precipitado apressa-se para a penúria."
+    },
+    {
+     "referencia": "Provérbios 21:20",
+     "texto": "Há tesouro precioso e azeite na casa do sábio; mas o homem insensato os devora."
+    }
+   ],
+   "tema": "leitura",
+   "titulo": "Três de Provérbios 21",
+   "gancho": "Três versículos do mesmo capítulo, sem comentário. Só o texto.",
+   "pergunta": "Qual dos três você leva para hoje?",
+   "cta": "Leia Provérbios 21 inteiro hoje.",
+   "rosto": "assets/marca/sabio-rosto.png",
+   "arquivos": [
+    "carrosseis/CAR-106/CAR-106-01.jpg",
+    "carrosseis/CAR-106/CAR-106-02.jpg",
+    "carrosseis/CAR-106/CAR-106-03.jpg",
+    "carrosseis/CAR-106/CAR-106-04.jpg",
+    "carrosseis/CAR-106/CAR-106-05.jpg"
+   ],
+   "sha256": {
+    "carrosseis/CAR-106/CAR-106-01.jpg": "0b3403090b0426062645933d75f61e5418035ef3e0cfb7a7f7fac47b8fd9c93c",
+    "carrosseis/CAR-106/CAR-106-02.jpg": "1da8a7cc9e76a2ad5d35f7fa60f53afece401e9db7ea7862cee86ce9777527e4",
+    "carrosseis/CAR-106/CAR-106-03.jpg": "1dcbff554b07028e6996445a0a907d5223ca24efdde1b3b24445887a393c8c8d",
+    "carrosseis/CAR-106/CAR-106-04.jpg": "688e4dde4080e9a18f369a705dbf7a0fcd9638ea03c84969d215b543f15fab3a",
+    "carrosseis/CAR-106/CAR-106-05.jpg": "1de2a61bc6d2e3ba79ed7abaa873a6d38f7575c0cf61abcff2caf385b11c7a97"
+   },
+   "status": "aprovado",
+   "aprovado_por": "automatico",
+   "aprovado_em": "2026-12-08T14:06:13+00:00",
+   "publicado_em": null,
+   "instagram_media_id": null,
+   "criado_em": "2026-12-08T14:06:11+00:00",
+   "produzido_em": "2026-12-08T14:06:12+00:00"
   }
  ]
 }
