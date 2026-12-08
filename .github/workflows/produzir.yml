@@ -83,6 +83,12 @@ jobs:
             output/**/producao.json
           retention-days: 2
 
+      # Mesma aprovação de máquina do piloto automático (decisão de 06/09: sem
+      # portão humano). Sem isto o Reel refeito ficava "em_revisao" até as
+      # 02:15 do dia seguinte e o publicador pegava um vídeo vencido.
+      - name: Aprovar automaticamente os Reels que passaram nas checagens
+        run: python -m src.aprovar_auto --reels
+
       - name: Commitar os Reels produzidos
         run: |
           git config user.name "estudio-sabio"

@@ -11,6 +11,7 @@ on:
 permissions:
   contents: read
   issues: write
+  actions: write
 
 jobs:
   vigiar:
@@ -34,3 +35,16 @@ jobs:
               title: "Reserva de conteúdo acabando",
               body: `Reels aprovados na fila: ${{ steps.check.outputs.aprovados }}\nCarrosséis disponíveis para a tarde: ${{ steps.check.outputs.carrosseis_disponiveis }}\n\nO reabastecimento automático roda diariamente. Se a reserva continuar baixa, confira o workflow **Reabastecer o canal (piloto automático)** e os logs do estúdio.`
             })
+
+      - name: Refazer Reels com produção vencida (motor ou roteiro mudou)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ids=$(python ops/renderizar_vencidos.py)
+          if [ -n "$ids" ]; then
+            echo "Renderizando de novo: $ids" | tee -a "$GITHUB_STEP_SUMMARY"
+            gh workflow run produzir.yml -f episodios="$ids"
+          else
+            echo "Próximos Reels com produção em dia." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
