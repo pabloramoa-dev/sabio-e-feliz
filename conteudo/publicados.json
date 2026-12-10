@@ -3945,5 +3945,28 @@
   },
   "metricas_24h": null,
   "metricas_72h": null
+ },
+ {
+  "id": "EP-090",
+  "referencia": "Provérbios 10:19",
+  "titulo": "Quando o silêncio resolve",
+  "formato": "A",
+  "arquivo": "reels/EP-090.mp4",
+  "sha256": "ea088d0e1675f7fbe987f30de70d451f3b3d0eaf3976bdd1791572f61dcb11a6",
+  "url_video": "https://raw.githubusercontent.com/pabloramoa-dev/sabio-e-feliz/main/reels/EP-090.mp4",
+  "instagram_media_id": "18220943800361363",
+  "publicado_em": "2026-12-10T02:26:39+00:00",
+  "commit": "506668f4e92cb2e4e6b86c6180f2b448b0c34d08",
+  "execucao": "48456278564",
+  "tecnico": {
+   "duracao_s": 37.23,
+   "resolucao": "1080x1920",
+   "fps": "30/1",
+   "tamanho_mb": 26.74,
+   "codec_video": "h264",
+   "codec_audio": "aac"
+  },
+  "metricas_24h": null,
+  "metricas_72h": null
  }
 ]
