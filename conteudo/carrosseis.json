@@ -1,7 +1,7 @@
 {
  "fonte": "João Ferreira de Almeida — domínio público (Open Bibles)",
  "aviso": "As explicações são paráfrases editoriais, não tradução nem comentário confessional.",
- "total": 107,
+ "total": 108,
  "carrosseis": [
   {
    "id": "CAR-001",
@@ -5808,6 +5808,60 @@
    "instagram_media_id": null,
    "criado_em": "2026-12-09T18:54:18+00:00",
    "produzido_em": "2026-12-09T18:58:21+00:00"
+  },
+  {
+   "id": "CAR-108",
+   "origem": "reserva",
+   "formato": "D",
+   "referencias": [
+    "PRO-29-04",
+    "PRO-29-20",
+    "PRO-29-21"
+   ],
+   "referencia_exibida": "Provérbios 29",
+   "capitulo": 29,
+   "texto_biblico": "O rei pela justiça estabelece a terra; mas o que exige presentes a transtorna.",
+   "versiculos": [
+    {
+     "referencia": "Provérbios 29:4",
+     "texto": "O rei pela justiça estabelece a terra; mas o que exige presentes a transtorna."
+    },
+    {
+     "referencia": "Provérbios 29:20",
+     "texto": "Vês um homem precipitado nas suas palavras? Maior esperança há para o tolo do que para ele."
+    },
+    {
+     "referencia": "Provérbios 29:21",
+     "texto": "Aquele que cria delicadamente o seu servo desde a meninice, no fim tê-lo-á por herdeiro."
+    }
+   ],
+   "tema": "leitura",
+   "titulo": "Três de Provérbios 29",
+   "gancho": "Três versículos do mesmo capítulo, sem comentário. Só o texto.",
+   "pergunta": "Qual dos três você leva para hoje?",
+   "cta": "Leia Provérbios 29 inteiro hoje.",
+   "rosto": "assets/marca/sabio-rosto.png",
+   "arquivos": [
+    "carrosseis/CAR-108/CAR-108-01.jpg",
+    "carrosseis/CAR-108/CAR-108-02.jpg",
+    "carrosseis/CAR-108/CAR-108-03.jpg",
+    "carrosseis/CAR-108/CAR-108-04.jpg",
+    "carrosseis/CAR-108/CAR-108-05.jpg"
+   ],
+   "sha256": {
+    "carrosseis/CAR-108/CAR-108-01.jpg": "3de5c533cf0a949ce18f2bdfd1824fc166d8332f91180967d3cfdea769d88f6a",
+    "carrosseis/CAR-108/CAR-108-02.jpg": "d1eee49b96bfeb38b0634eb5daa5925fff8815c0afe52196304d0dab88403067",
+    "carrosseis/CAR-108/CAR-108-03.jpg": "6b3d588ad5fd4a5d98e18f62886939c5e599d203c833e4cf079e6a77d7a29e69",
+    "carrosseis/CAR-108/CAR-108-04.jpg": "df75acab61f8aa10c130ace257ffeafbc9452f9a2ac666fb393b64d8b07b366e",
+    "carrosseis/CAR-108/CAR-108-05.jpg": "bdee80ec9e165fa06f021fa1eafc65d72cc6fe2db613df72854b1027c88ab371"
+   },
+   "status": "aprovado",
+   "aprovado_por": "automatico",
+   "aprovado_em": "2026-12-10T20:52:26+00:00",
+   "publicado_em": null,
+   "instagram_media_id": null,
+   "criado_em": "2026-12-10T20:49:06+00:00",
+   "produzido_em": "2026-12-10T20:52:26+00:00"
   }
  ]
 }

@@ -3509,5 +3509,43 @@
    "created_at": "2026-12-09T18:58:20.148420+00:00"
   },
   "renderizador": "hyperframes"
+ },
+ {
+  "id": "EP-111",
+  "origem": "reserva",
+  "referencias": [
+   "PRO-16-18"
+  ],
+  "referencia_exibida": "Provérbios 16:18",
+  "texto_biblico": "A soberba precede a destruição, e a altivez do espírito precede a queda.",
+  "formato": "B",
+  "tema": "humildade",
+  "titulo": "O degrau que ninguém vê",
+  "gancho": "Já tropeçou justo no dia em que estava se achando?",
+  "reflexao": "Depois de receber elogios, você começa a assumir tarefas demais e ignora quem avisa que o prazo é curto. A confiança vira problema quando deixa de ouvir a realidade.",
+  "aplicacao": "Reconheça os próprios limites, peça ajuda quando necessário e planeje o que realmente consegue fazer. Não é preciso provar valor o tempo todo.",
+  "cta": "Manda pra quem reconhece o valor da humildade.",
+  "cta_tipo": "envio",
+  "arquivo": "reels/EP-111.mp4",
+  "duracao_s": 37.6,
+  "sha256": "96b977f88835fae5c2654569254d868ba021b9f30382dbf58714d154c8ff7c8a",
+  "status": "aprovado",
+  "aprovado_por": "automatico",
+  "aprovado_em": "2026-12-10T20:52:26+00:00",
+  "prioridade": 50,
+  "publicado_em": null,
+  "instagram_media_id": null,
+  "criado_em": "2026-12-10T20:49:06+00:00",
+  "estilo": "aplicado_v1",
+  "curto": false,
+  "variante_aplicada": 1,
+  "render_receipt": {
+   "version": "cross-channel-2026-10-20-v1",
+   "engine_sha256": "fe591fb74b9ae6968985417854b1820a5067032e0c65d70f4b20edab48b5fa1a",
+   "editorial_sha256": "3c92a36dec4ff2de6d39fff6560030267bebf05047d2fe4aaf0b2df0703468a7",
+   "video_sha256": "96b977f88835fae5c2654569254d868ba021b9f30382dbf58714d154c8ff7c8a",
+   "created_at": "2026-12-10T20:52:25.869901+00:00"
+  },
+  "renderizador": "hyperframes"
  }
 ]
