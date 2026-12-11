@@ -3547,5 +3547,43 @@
    "created_at": "2026-12-10T20:52:25.869901+00:00"
   },
   "renderizador": "hyperframes"
+ },
+ {
+  "id": "EP-112",
+  "origem": "reserva",
+  "referencias": [
+   "PRO-12-25"
+  ],
+  "referencia_exibida": "Provérbios 12:25",
+  "texto_biblico": "A ansiedade no coração do homem o abate; mas uma boa palavra o alegra.",
+  "formato": "C",
+  "tema": "generosidade",
+  "titulo": "Uma boa palavra",
+  "gancho": "Você sabe quem está carregando peso em silêncio?",
+  "reflexao": "Seu irmão comenta que está preocupado com as contas e você quase responde: Todo mundo tem problema. Mas essa frase pode fazê-lo se sentir ainda mais sozinho.",
+  "aplicacao": "Em vez de minimizar, diga: Imagino que esteja difícil. Quer pensar comigo numa saída? Uma boa palavra não resolve tudo, mas pode oferecer companhia.",
+  "cta": "Manda pra quem precisa de uma boa palavra hoje.",
+  "cta_tipo": "envio",
+  "arquivo": "reels/EP-112.mp4",
+  "duracao_s": 37.47,
+  "sha256": "f627aaf9ab520ce07052611fb6f863fc7a8db3c8307266e3a1dae9d71ac82d46",
+  "status": "aprovado",
+  "aprovado_por": "automatico",
+  "aprovado_em": "2026-12-11T21:59:37+00:00",
+  "prioridade": 50,
+  "publicado_em": null,
+  "instagram_media_id": null,
+  "criado_em": "2026-12-11T21:55:41+00:00",
+  "estilo": "aplicado_v1",
+  "curto": false,
+  "variante_aplicada": 1,
+  "render_receipt": {
+   "version": "cross-channel-2026-10-20-v1",
+   "engine_sha256": "fe591fb74b9ae6968985417854b1820a5067032e0c65d70f4b20edab48b5fa1a",
+   "editorial_sha256": "d9f61d7e7feb17f31669432ded35c649ba85ea016113084be548eca4413b591c",
+   "video_sha256": "f627aaf9ab520ce07052611fb6f863fc7a8db3c8307266e3a1dae9d71ac82d46",
+   "created_at": "2026-12-11T21:59:36.041073+00:00"
+  },
+  "renderizador": "hyperframes"
  }
 ]

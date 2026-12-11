@@ -1,7 +1,7 @@
 {
  "fonte": "João Ferreira de Almeida — domínio público (Open Bibles)",
  "aviso": "As explicações são paráfrases editoriais, não tradução nem comentário confessional.",
- "total": 108,
+ "total": 109,
  "carrosseis": [
   {
    "id": "CAR-001",
@@ -5862,6 +5862,60 @@
    "instagram_media_id": null,
    "criado_em": "2026-12-10T20:49:06+00:00",
    "produzido_em": "2026-12-10T20:52:26+00:00"
+  },
+  {
+   "id": "CAR-109",
+   "origem": "reserva",
+   "formato": "D",
+   "referencias": [
+    "PRO-24-05",
+    "PRO-24-11",
+    "PRO-24-27"
+   ],
+   "referencia_exibida": "Provérbios 24",
+   "capitulo": 24,
+   "texto_biblico": "O sábio é mais poderoso do que o forte; e o inteligente do que o que possui a força.",
+   "versiculos": [
+    {
+     "referencia": "Provérbios 24:5",
+     "texto": "O sábio é mais poderoso do que o forte; e o inteligente do que o que possui a força."
+    },
+    {
+     "referencia": "Provérbios 24:11",
+     "texto": "Livra os que estão sendo levados à morte, detém os que vão tropeçando para a matança."
+    },
+    {
+     "referencia": "Provérbios 24:27",
+     "texto": "Prepara os teus trabalhos de fora, apronta bem o teu campo; e depois edifica a tua casa."
+    }
+   ],
+   "tema": "leitura",
+   "titulo": "Três de Provérbios 24",
+   "gancho": "Três versículos do mesmo capítulo, sem comentário. Só o texto.",
+   "pergunta": "Qual dos três você leva para hoje?",
+   "cta": "Leia Provérbios 24 inteiro hoje.",
+   "rosto": "assets/marca/sabio-rosto.png",
+   "arquivos": [
+    "carrosseis/CAR-109/CAR-109-01.jpg",
+    "carrosseis/CAR-109/CAR-109-02.jpg",
+    "carrosseis/CAR-109/CAR-109-03.jpg",
+    "carrosseis/CAR-109/CAR-109-04.jpg",
+    "carrosseis/CAR-109/CAR-109-05.jpg"
+   ],
+   "sha256": {
+    "carrosseis/CAR-109/CAR-109-01.jpg": "c0d712d630f0cdff90373cf5b9d8dce4b7830d413687bbd942624c189befa314",
+    "carrosseis/CAR-109/CAR-109-02.jpg": "998052bf28cc09de7e98d3ace9c52fa97d8c60a87240119526b14278fedabd5e",
+    "carrosseis/CAR-109/CAR-109-03.jpg": "8eed7167c0ea320ae27ce1d24535cab341825a02a7e9b911591798df8dcc4c44",
+    "carrosseis/CAR-109/CAR-109-04.jpg": "58f712df713c96cea718f1f308d44a5bdf7a0ad7a55c447b8181a24ed1470f02",
+    "carrosseis/CAR-109/CAR-109-05.jpg": "e28f8a187dabc4cc7a236492c31f4c04bb79cdd14777e0858739760c7a689d68"
+   },
+   "status": "aprovado",
+   "aprovado_por": "automatico",
+   "aprovado_em": "2026-12-11T21:59:37+00:00",
+   "publicado_em": null,
+   "instagram_media_id": null,
+   "criado_em": "2026-12-11T21:55:41+00:00",
+   "produzido_em": "2026-12-11T21:59:37+00:00"
   }
  ]
 }
