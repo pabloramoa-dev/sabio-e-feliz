@@ -1,7 +1,7 @@
 {
  "fonte": "João Ferreira de Almeida — domínio público (Open Bibles)",
  "aviso": "As explicações são paráfrases editoriais, não tradução nem comentário confessional.",
- "total": 109,
+ "total": 110,
  "carrosseis": [
   {
    "id": "CAR-001",
@@ -5916,6 +5916,60 @@
    "instagram_media_id": null,
    "criado_em": "2026-12-11T21:55:41+00:00",
    "produzido_em": "2026-12-11T21:59:37+00:00"
+  },
+  {
+   "id": "CAR-110",
+   "origem": "reserva",
+   "formato": "D",
+   "referencias": [
+    "PRO-06-02",
+    "PRO-06-05",
+    "PRO-06-35"
+   ],
+   "referencia_exibida": "Provérbios 6",
+   "capitulo": 6,
+   "texto_biblico": "estás enredado pelos teus lábios; estás preso pelas palavras da tua boca.",
+   "versiculos": [
+    {
+     "referencia": "Provérbios 6:2",
+     "texto": "estás enredado pelos teus lábios; estás preso pelas palavras da tua boca."
+    },
+    {
+     "referencia": "Provérbios 6:5",
+     "texto": "livra-te como a gazela da mão do caçador, e como a ave da mão do passarinheiro."
+    },
+    {
+     "referencia": "Provérbios 6:35",
+     "texto": "Não aceitará resgate algum, nem se aplacará, ainda que multipliques os presentes."
+    }
+   ],
+   "tema": "leitura",
+   "titulo": "Três de Provérbios 6",
+   "gancho": "Três versículos do mesmo capítulo, sem comentário. Só o texto.",
+   "pergunta": "Qual dos três você leva para hoje?",
+   "cta": "Leia Provérbios 6 inteiro hoje.",
+   "rosto": "assets/marca/sabio-rosto.png",
+   "arquivos": [
+    "carrosseis/CAR-110/CAR-110-01.jpg",
+    "carrosseis/CAR-110/CAR-110-02.jpg",
+    "carrosseis/CAR-110/CAR-110-03.jpg",
+    "carrosseis/CAR-110/CAR-110-04.jpg",
+    "carrosseis/CAR-110/CAR-110-05.jpg"
+   ],
+   "sha256": {
+    "carrosseis/CAR-110/CAR-110-01.jpg": "4498f290e2a0ef5640db49a84c9f46e05d4b7850aab9658c219e3a3fc8c06372",
+    "carrosseis/CAR-110/CAR-110-02.jpg": "77d8e5af2d8ae79ce0e8f7c15d239045e9e21220bd0b92ffa97a693f8a5576e2",
+    "carrosseis/CAR-110/CAR-110-03.jpg": "dc8c416a92df5826bf0e64b85ae5844adec4a48f9eb3754211f7b74fd55e5793",
+    "carrosseis/CAR-110/CAR-110-04.jpg": "adb595a200a459437c191f1571924a5c9b168063299da9a5bfd10b4b76734556",
+    "carrosseis/CAR-110/CAR-110-05.jpg": "093b14491727aeca9eb8576e1919b61ab6138c972a643b771c06e492f0e713a0"
+   },
+   "status": "aprovado",
+   "aprovado_por": "automatico",
+   "aprovado_em": "2026-12-12T20:45:06+00:00",
+   "publicado_em": null,
+   "instagram_media_id": null,
+   "criado_em": "2026-12-12T20:41:26+00:00",
+   "produzido_em": "2026-12-12T20:45:05+00:00"
   }
  ]
 }
