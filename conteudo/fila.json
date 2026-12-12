@@ -2881,11 +2881,11 @@
   "cta": "Manda pra quem está aprendendo a lidar com a raiva.",
   "cta_tipo": "envio",
   "arquivo": "reels/EP-094.mp4",
-  "duracao_s": 33.5,
-  "sha256": "d46f9cd9d5cbc73839de6c77d3c11a1fab4cc4fd0fa938e47efeaab2cb43e6e4",
+  "duracao_s": 38.27,
+  "sha256": "f7ac6ead087a9c7c35f3e807f461e8424365dcbb969deb37da3084cf0d7df0e6",
   "status": "aprovado",
   "aprovado_por": "automatico",
-  "aprovado_em": "2026-11-18T14:09:05+00:00",
+  "aprovado_em": "2026-12-12T02:49:48+00:00",
   "prioridade": 50,
   "publicado_em": null,
   "instagram_media_id": null,
@@ -2895,10 +2895,10 @@
   "variante_aplicada": 1,
   "render_receipt": {
    "version": "cross-channel-2026-10-20-v1",
-   "engine_sha256": "bcb0c3dba29b6a4107b02273b5a494e74551e0457cd6172a36e8e0892b7346b6",
+   "engine_sha256": "fe591fb74b9ae6968985417854b1820a5067032e0c65d70f4b20edab48b5fa1a",
    "editorial_sha256": "5b89f106366977325768d1ac165a633221b2bf7f7938bae93cd07c57640d093f",
-   "video_sha256": "d46f9cd9d5cbc73839de6c77d3c11a1fab4cc4fd0fa938e47efeaab2cb43e6e4",
-   "created_at": "2026-11-18T14:09:04.073231+00:00"
+   "video_sha256": "f7ac6ead087a9c7c35f3e807f461e8424365dcbb969deb37da3084cf0d7df0e6",
+   "created_at": "2026-12-12T02:49:31.043130+00:00"
   },
   "renderizador": "hyperframes"
  },
