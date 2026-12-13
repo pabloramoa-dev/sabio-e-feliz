@@ -1,7 +1,7 @@
 {
  "fonte": "João Ferreira de Almeida — domínio público (Open Bibles)",
  "aviso": "As explicações são paráfrases editoriais, não tradução nem comentário confessional.",
- "total": 110,
+ "total": 111,
  "carrosseis": [
   {
    "id": "CAR-001",
@@ -5970,6 +5970,60 @@
    "instagram_media_id": null,
    "criado_em": "2026-12-12T20:41:26+00:00",
    "produzido_em": "2026-12-12T20:45:05+00:00"
+  },
+  {
+   "id": "CAR-111",
+   "origem": "reserva",
+   "formato": "D",
+   "referencias": [
+    "PRO-25-16",
+    "PRO-25-18",
+    "PRO-25-27"
+   ],
+   "referencia_exibida": "Provérbios 25",
+   "capitulo": 25,
+   "texto_biblico": "Se achaste mel, come somente o que te basta, para que porventura não te fartes dele, e o venhas a vomitar.",
+   "versiculos": [
+    {
+     "referencia": "Provérbios 25:16",
+     "texto": "Se achaste mel, come somente o que te basta, para que porventura não te fartes dele, e o venhas a vomitar."
+    },
+    {
+     "referencia": "Provérbios 25:18",
+     "texto": "Malho, e espada, e flecha aguda é o homem que levanta falso testemunho contra o seu próximo."
+    },
+    {
+     "referencia": "Provérbios 25:27",
+     "texto": "comer muito mel não é bom; não multipliques, pois, as palavras de lisonja."
+    }
+   ],
+   "tema": "leitura",
+   "titulo": "Três de Provérbios 25",
+   "gancho": "Três versículos do mesmo capítulo, sem comentário. Só o texto.",
+   "pergunta": "Qual dos três você leva para hoje?",
+   "cta": "Leia Provérbios 25 inteiro hoje.",
+   "rosto": "assets/marca/sabio-rosto.png",
+   "arquivos": [
+    "carrosseis/CAR-111/CAR-111-01.jpg",
+    "carrosseis/CAR-111/CAR-111-02.jpg",
+    "carrosseis/CAR-111/CAR-111-03.jpg",
+    "carrosseis/CAR-111/CAR-111-04.jpg",
+    "carrosseis/CAR-111/CAR-111-05.jpg"
+   ],
+   "sha256": {
+    "carrosseis/CAR-111/CAR-111-01.jpg": "fe1175a44999e21feee5bc243892b2f0ced3fdfcbcc435a0d3865d7407cd9b0f",
+    "carrosseis/CAR-111/CAR-111-02.jpg": "535c544172458e5d653bed99a480001b1d0a2b61d5ea4f81b4b336e839ca3b30",
+    "carrosseis/CAR-111/CAR-111-03.jpg": "ed5df7cbbb0f005689245a34b71c9d7b8b45d5600374084f45db5425eee3ab53",
+    "carrosseis/CAR-111/CAR-111-04.jpg": "0153ca517f02ed2f89f6cc4af726c0cb86f555b30241ae18e7fe3a06b9a78df6",
+    "carrosseis/CAR-111/CAR-111-05.jpg": "db67247ac66e1f2002617f00a09e200e73292cdcd2d9e3aa3252f250766f55fb"
+   },
+   "status": "aprovado",
+   "aprovado_por": "automatico",
+   "aprovado_em": "2026-12-13T19:59:03+00:00",
+   "publicado_em": null,
+   "instagram_media_id": null,
+   "criado_em": "2026-12-13T19:54:05+00:00",
+   "produzido_em": "2026-12-13T19:59:03+00:00"
   }
  ]
 }
