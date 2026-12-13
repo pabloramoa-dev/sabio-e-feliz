@@ -4058,5 +4058,28 @@
   },
   "metricas_24h": null,
   "metricas_72h": null
+ },
+ {
+  "id": "EP-093",
+  "referencia": "Provérbios 24:16",
+  "titulo": "Cair não é o fim",
+  "formato": "C",
+  "arquivo": "reels/EP-093.mp4",
+  "sha256": "693a43bfac97cc9867623868d12dd747caae5205cfd327de34456677ef5904be",
+  "url_video": "https://raw.githubusercontent.com/pabloramoa-dev/sabio-e-feliz/main/reels/EP-093.mp4",
+  "instagram_media_id": "18659627182025625",
+  "publicado_em": "2026-12-13T03:58:22+00:00",
+  "commit": "e8db565870e24d305f77dabf7afe80445d063958",
+  "execucao": "49064042034",
+  "tecnico": {
+   "duracao_s": 38.0,
+   "resolucao": "1080x1920",
+   "fps": "30/1",
+   "tamanho_mb": 27.42,
+   "codec_video": "h264",
+   "codec_audio": "aac"
+  },
+  "metricas_24h": null,
+  "metricas_72h": null
  }
 ]
