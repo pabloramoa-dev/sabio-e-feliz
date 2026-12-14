@@ -2957,11 +2957,11 @@
   "cta": "Manda pra quem valoriza a honestidade.",
   "cta_tipo": "envio",
   "arquivo": "reels/EP-096.mp4",
-  "duracao_s": 33.8,
-  "sha256": "b77e1553efaf1d31ef79278102ebdbc7918232d4ef53188a5d5bab6305343152",
+  "duracao_s": 38.43,
+  "sha256": "7c63a5b1211c92965bbfda9658afbddb78222c063cffbf1d89e1376c08c5347f",
   "status": "aprovado",
   "aprovado_por": "automatico",
-  "aprovado_em": "2026-11-19T14:38:09+00:00",
+  "aprovado_em": "2026-12-14T01:19:05+00:00",
   "prioridade": 50,
   "publicado_em": null,
   "instagram_media_id": null,
@@ -2971,10 +2971,10 @@
   "variante_aplicada": 1,
   "render_receipt": {
    "version": "cross-channel-2026-10-20-v1",
-   "engine_sha256": "bcb0c3dba29b6a4107b02273b5a494e74551e0457cd6172a36e8e0892b7346b6",
+   "engine_sha256": "fe591fb74b9ae6968985417854b1820a5067032e0c65d70f4b20edab48b5fa1a",
    "editorial_sha256": "0d7080b8cdc17b4a00d2de914b0faace90504ce95a481eed5b38efbe6e2758fd",
-   "video_sha256": "b77e1553efaf1d31ef79278102ebdbc7918232d4ef53188a5d5bab6305343152",
-   "created_at": "2026-11-19T14:33:47.015871+00:00"
+   "video_sha256": "7c63a5b1211c92965bbfda9658afbddb78222c063cffbf1d89e1376c08c5347f",
+   "created_at": "2026-12-14T01:18:51.814424+00:00"
   },
   "renderizador": "hyperframes"
  },
