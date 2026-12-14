@@ -1,7 +1,7 @@
 {
  "fonte": "João Ferreira de Almeida — domínio público (Open Bibles)",
  "aviso": "As explicações são paráfrases editoriais, não tradução nem comentário confessional.",
- "total": 111,
+ "total": 112,
  "carrosseis": [
   {
    "id": "CAR-001",
@@ -6024,6 +6024,60 @@
    "instagram_media_id": null,
    "criado_em": "2026-12-13T19:54:05+00:00",
    "produzido_em": "2026-12-13T19:59:03+00:00"
+  },
+  {
+   "id": "CAR-112",
+   "origem": "reserva",
+   "formato": "D",
+   "referencias": [
+    "PRO-29-06",
+    "PRO-29-17",
+    "PRO-29-27"
+   ],
+   "referencia_exibida": "Provérbios 29",
+   "capitulo": 29,
+   "texto_biblico": "Na transgressão do homem mau há laço; mas o justo canta e se regozija.",
+   "versiculos": [
+    {
+     "referencia": "Provérbios 29:6",
+     "texto": "Na transgressão do homem mau há laço; mas o justo canta e se regozija."
+    },
+    {
+     "referencia": "Provérbios 29:17",
+     "texto": "Corrige a teu filho, e ele te dará descanso; sim, deleitará o teu coração."
+    },
+    {
+     "referencia": "Provérbios 29:27",
+     "texto": "O ímpio é abominação para os justos; e o que é reto no seu caminho é abominação para o ímpio."
+    }
+   ],
+   "tema": "leitura",
+   "titulo": "Três de Provérbios 29",
+   "gancho": "Três versículos do mesmo capítulo, sem comentário. Só o texto.",
+   "pergunta": "Qual dos três você leva para hoje?",
+   "cta": "Leia Provérbios 29 inteiro hoje.",
+   "rosto": "assets/marca/sabio-rosto.png",
+   "arquivos": [
+    "carrosseis/CAR-112/CAR-112-01.jpg",
+    "carrosseis/CAR-112/CAR-112-02.jpg",
+    "carrosseis/CAR-112/CAR-112-03.jpg",
+    "carrosseis/CAR-112/CAR-112-04.jpg",
+    "carrosseis/CAR-112/CAR-112-05.jpg"
+   ],
+   "sha256": {
+    "carrosseis/CAR-112/CAR-112-01.jpg": "3de5c533cf0a949ce18f2bdfd1824fc166d8332f91180967d3cfdea769d88f6a",
+    "carrosseis/CAR-112/CAR-112-02.jpg": "c6fc6b8c3eab6b444dad4379999847dc327a71c8f12f48cc6a752c9e6a4a3514",
+    "carrosseis/CAR-112/CAR-112-03.jpg": "ff0d4abbd4075b3cc903e471a234a6556715fff87a88c728289dc2a827af7805",
+    "carrosseis/CAR-112/CAR-112-04.jpg": "998c9437d959f0168fc1b311a3d703252ff2f1a88be486245dfb876760a0df10",
+    "carrosseis/CAR-112/CAR-112-05.jpg": "bdee80ec9e165fa06f021fa1eafc65d72cc6fe2db613df72854b1027c88ab371"
+   },
+   "status": "aprovado",
+   "aprovado_por": "automatico",
+   "aprovado_em": "2026-12-14T22:31:27+00:00",
+   "publicado_em": null,
+   "instagram_media_id": null,
+   "criado_em": "2026-12-14T22:26:35+00:00",
+   "produzido_em": "2026-12-14T22:31:27+00:00"
   }
  ]
 }
