@@ -2757,10 +2757,94 @@
         "comments": 0,
         "shares_per_1000_reached": null
       }
+    },
+    {
+      "media_id": "17961721176276629",
+      "window": "24h",
+      "age_hours": 26.73,
+      "collected_at": "2026-12-15T12:01:46.457285+00:00",
+      "metrics": {
+        "reach": 1,
+        "shares": 0,
+        "saved": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares_per_1000_reached": 0.0
+      }
+    },
+    {
+      "media_id": "18235391017330890",
+      "window": "24h",
+      "age_hours": 32.72,
+      "collected_at": "2026-12-15T12:01:46.457285+00:00",
+      "metrics": {
+        "reach": 114,
+        "shares": 1,
+        "saved": 1,
+        "likes": 6,
+        "comments": 0,
+        "shares_per_1000_reached": 8.77
+      }
+    },
+    {
+      "media_id": "17943532806407353",
+      "window": "24h",
+      "age_hours": 51.07,
+      "collected_at": "2026-12-15T12:01:46.457285+00:00",
+      "metrics": {
+        "reach": 1,
+        "shares": 0,
+        "saved": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares_per_1000_reached": 0.0
+      }
+    },
+    {
+      "media_id": "18404641450162230",
+      "window": "72h",
+      "age_hours": 73.17,
+      "collected_at": "2026-12-15T12:01:46.457285+00:00",
+      "metrics": {
+        "reach": 1,
+        "shares": 0,
+        "saved": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares_per_1000_reached": 0.0
+      }
+    },
+    {
+      "media_id": "18195079948417216",
+      "window": "72h",
+      "age_hours": 78.87,
+      "collected_at": "2026-12-15T12:01:46.457285+00:00",
+      "metrics": {
+        "reach": 109,
+        "shares": 0,
+        "saved": 0,
+        "likes": 1,
+        "comments": 0,
+        "shares_per_1000_reached": 0.0
+      }
+    },
+    {
+      "media_id": "17915420355475160",
+      "window": "72h",
+      "age_hours": 97.28,
+      "collected_at": "2026-12-15T12:01:46.457285+00:00",
+      "metrics": {
+        "reach": 3,
+        "shares": 0,
+        "saved": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares_per_1000_reached": 0.0
+      }
     }
   ],
   "status": "ok",
   "errors": [],
-  "updated_at": "2026-12-14T05:41:09.184016+00:00",
+  "updated_at": "2026-12-15T12:01:46.457285+00:00",
   "account": "sabioefeliz"
 }
