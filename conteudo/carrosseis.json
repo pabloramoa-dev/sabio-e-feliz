@@ -1,7 +1,7 @@
 {
  "fonte": "João Ferreira de Almeida — domínio público (Open Bibles)",
  "aviso": "As explicações são paráfrases editoriais, não tradução nem comentário confessional.",
- "total": 113,
+ "total": 114,
  "carrosseis": [
   {
    "id": "CAR-001",
@@ -6132,6 +6132,60 @@
    "instagram_media_id": "18113111453632427",
    "criado_em": "2026-12-16T01:06:32+00:00",
    "produzido_em": "2026-12-16T01:10:49+00:00"
+  },
+  {
+   "id": "CAR-114",
+   "origem": "reserva",
+   "formato": "D",
+   "referencias": [
+    "PRO-28-02",
+    "PRO-28-05",
+    "PRO-28-28"
+   ],
+   "referencia_exibida": "Provérbios 28",
+   "capitulo": 28,
+   "texto_biblico": "Por causa da transgressão duma terra são muitos os seus príncipes; mas por virtude de homens prudentes e entendidos, ela subsistirá por longo tempo.",
+   "versiculos": [
+    {
+     "referencia": "Provérbios 28:2",
+     "texto": "Por causa da transgressão duma terra são muitos os seus príncipes; mas por virtude de homens prudentes e entendidos, ela subsistirá por longo tempo."
+    },
+    {
+     "referencia": "Provérbios 28:5",
+     "texto": "Os homens maus não entendem a justiça; mas os que buscam ao Senhor a entendem plenamente."
+    },
+    {
+     "referencia": "Provérbios 28:28",
+     "texto": "Quando os ímpios sobem, escondem-se os homens; mas quando eles perecem, multiplicam-se os justos."
+    }
+   ],
+   "tema": "leitura",
+   "titulo": "Três de Provérbios 28",
+   "gancho": "Três versículos do mesmo capítulo, sem comentário. Só o texto.",
+   "pergunta": "Qual dos três você leva para hoje?",
+   "cta": "Leia Provérbios 28 inteiro hoje.",
+   "rosto": "assets/marca/sabio-rosto.png",
+   "arquivos": [
+    "carrosseis/CAR-114/CAR-114-01.jpg",
+    "carrosseis/CAR-114/CAR-114-02.jpg",
+    "carrosseis/CAR-114/CAR-114-03.jpg",
+    "carrosseis/CAR-114/CAR-114-04.jpg",
+    "carrosseis/CAR-114/CAR-114-05.jpg"
+   ],
+   "sha256": {
+    "carrosseis/CAR-114/CAR-114-01.jpg": "0df865a2dbf27f792bbdcfb607986de5715527b5293fabd95cfe2664e726fa5d",
+    "carrosseis/CAR-114/CAR-114-02.jpg": "afd2bd8dca3f8ab2c09a434eb303a3efab2d599e41e60055d93c55c5c9e22feb",
+    "carrosseis/CAR-114/CAR-114-03.jpg": "fb4f39ae967ef43f26be8af074dc620a843160989cb88cba67c2151100b891bd",
+    "carrosseis/CAR-114/CAR-114-04.jpg": "aac0e214d9f8d865e1555332162159e978f5065ce53fc7e3b33b793b58e7efd6",
+    "carrosseis/CAR-114/CAR-114-05.jpg": "293a8faaa4c848f324d7be368d6c23d8984da9c19ac6311a0a414587337cb7a4"
+   },
+   "status": "aprovado",
+   "aprovado_por": "automatico",
+   "aprovado_em": "2026-12-16T16:02:21+00:00",
+   "publicado_em": null,
+   "instagram_media_id": null,
+   "criado_em": "2026-12-16T15:58:03+00:00",
+   "produzido_em": "2026-12-16T16:02:21+00:00"
   }
  ]
 }

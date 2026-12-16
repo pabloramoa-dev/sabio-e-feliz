@@ -3737,5 +3737,43 @@
    "created_at": "2026-12-16T01:10:48.068344+00:00"
   },
   "renderizador": "hyperframes"
+ },
+ {
+  "id": "EP-117",
+  "origem": "reserva",
+  "referencias": [
+   "PRO-16-18"
+  ],
+  "referencia_exibida": "Provérbios 16:18",
+  "texto_biblico": "A soberba precede a destruição, e a altivez do espírito precede a queda.",
+  "formato": "B",
+  "tema": "humildade",
+  "titulo": "O degrau que ninguém vê",
+  "gancho": "Já tropeçou justo no dia em que estava se achando?",
+  "reflexao": "Você domina um assunto e começa a tratar as dúvidas dos outros como bobagem. Um dia, comete um erro simples porque achou que não precisava conferir nada.",
+  "aplicacao": "Antes de afirmar que sabe tudo, reveja o trabalho e ouça outra opinião. A humildade abre espaço para aprender mesmo quando temos experiência.",
+  "cta": "Manda pra quem reconhece o valor da humildade.",
+  "cta_tipo": "envio",
+  "arquivo": "reels/EP-117.mp4",
+  "duracao_s": 36.47,
+  "sha256": "5bb10b11dfaadbbbbca4fe3cbcc14f8d4eab37a6eb1d7f96ac429b2475b7d920",
+  "status": "aprovado",
+  "aprovado_por": "automatico",
+  "aprovado_em": "2026-12-16T16:02:21+00:00",
+  "prioridade": 50,
+  "publicado_em": null,
+  "instagram_media_id": null,
+  "criado_em": "2026-12-16T15:58:03+00:00",
+  "estilo": "aplicado_v1",
+  "curto": false,
+  "variante_aplicada": 0,
+  "render_receipt": {
+   "version": "cross-channel-2026-10-20-v1",
+   "engine_sha256": "fe591fb74b9ae6968985417854b1820a5067032e0c65d70f4b20edab48b5fa1a",
+   "editorial_sha256": "8fb0edf0fa1f4275ce93fd9ee8ec1d271ae6d7277bbe6f64f240a8b860f23982",
+   "video_sha256": "5bb10b11dfaadbbbbca4fe3cbcc14f8d4eab37a6eb1d7f96ac429b2475b7d920",
+   "created_at": "2026-12-16T16:02:20.226264+00:00"
+  },
+  "renderizador": "hyperframes"
  }
 ]
