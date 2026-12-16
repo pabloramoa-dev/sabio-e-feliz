@@ -1,7 +1,7 @@
 {
  "fonte": "João Ferreira de Almeida — domínio público (Open Bibles)",
  "aviso": "As explicações são paráfrases editoriais, não tradução nem comentário confessional.",
- "total": 112,
+ "total": 113,
  "carrosseis": [
   {
    "id": "CAR-001",
@@ -6078,6 +6078,60 @@
    "instagram_media_id": null,
    "criado_em": "2026-12-14T22:26:35+00:00",
    "produzido_em": "2026-12-14T22:31:27+00:00"
+  },
+  {
+   "id": "CAR-113",
+   "origem": "reserva",
+   "formato": "D",
+   "referencias": [
+    "PRO-28-05",
+    "PRO-28-16",
+    "PRO-28-22"
+   ],
+   "referencia_exibida": "Provérbios 28",
+   "capitulo": 28,
+   "texto_biblico": "Os homens maus não entendem a justiça; mas os que buscam ao Senhor a entendem plenamente.",
+   "versiculos": [
+    {
+     "referencia": "Provérbios 28:5",
+     "texto": "Os homens maus não entendem a justiça; mas os que buscam ao Senhor a entendem plenamente."
+    },
+    {
+     "referencia": "Provérbios 28:16",
+     "texto": "O príncipe falto de entendimento é também opressor cruel; mas o que aborrece a avareza prolongará os seus dias."
+    },
+    {
+     "referencia": "Provérbios 28:22",
+     "texto": "Aquele que é cobiçoso corre atrás das riquezas; e não sabe que há de vir sobre ele a penúria."
+    }
+   ],
+   "tema": "leitura",
+   "titulo": "Três de Provérbios 28",
+   "gancho": "Três versículos do mesmo capítulo, sem comentário. Só o texto.",
+   "pergunta": "Qual dos três você leva para hoje?",
+   "cta": "Leia Provérbios 28 inteiro hoje.",
+   "rosto": "assets/marca/sabio-rosto.png",
+   "arquivos": [
+    "carrosseis/CAR-113/CAR-113-01.jpg",
+    "carrosseis/CAR-113/CAR-113-02.jpg",
+    "carrosseis/CAR-113/CAR-113-03.jpg",
+    "carrosseis/CAR-113/CAR-113-04.jpg",
+    "carrosseis/CAR-113/CAR-113-05.jpg"
+   ],
+   "sha256": {
+    "carrosseis/CAR-113/CAR-113-01.jpg": "4f6b903509babf31fb69a866fbf80fed346a3602fe9d00bcdf2f5a0b29519433",
+    "carrosseis/CAR-113/CAR-113-02.jpg": "df99644219e52367b6e54fd009f10cc7dec0672d14c83d12463916018462cd62",
+    "carrosseis/CAR-113/CAR-113-03.jpg": "fa23e91acdba2c37897b24c69210479f8e2d6834c2c8376c98762ee2286a72b5",
+    "carrosseis/CAR-113/CAR-113-04.jpg": "dc192e553f6ab5860ad644bc68e8ebd657d28f10dc15711c338a7fd97f5249c3",
+    "carrosseis/CAR-113/CAR-113-05.jpg": "293a8faaa4c848f324d7be368d6c23d8984da9c19ac6311a0a414587337cb7a4"
+   },
+   "status": "aprovado",
+   "aprovado_por": "automatico",
+   "aprovado_em": "2026-12-16T01:10:49+00:00",
+   "publicado_em": null,
+   "instagram_media_id": null,
+   "criado_em": "2026-12-16T01:06:32+00:00",
+   "produzido_em": "2026-12-16T01:10:49+00:00"
   }
  ]
 }

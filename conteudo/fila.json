@@ -3699,5 +3699,43 @@
    "created_at": "2026-12-14T22:31:26.427164+00:00"
   },
   "renderizador": "hyperframes"
+ },
+ {
+  "id": "EP-116",
+  "origem": "reserva",
+  "referencias": [
+   "PRO-21-23"
+  ],
+  "referencia_exibida": "Provérbios 21:23",
+  "texto_biblico": "O que guarda a sua boca e a sua língua, guarda das angústias a sua alma.",
+  "formato": "A",
+  "tema": "palavras",
+  "titulo": "O que não precisava ser dito",
+  "gancho": "Você já falou uma coisa e passou a semana pensando nela?",
+  "reflexao": "Numa conversa em família, você descobre um segredo que não deveria espalhar. A vontade de comentar com outra pessoa é grande, mas isso pode ferir uma confiança importante.",
+  "aplicacao": "Antes de falar, pergunte se a informação é sua para contar e se vai ajudar alguém. O silêncio responsável também é uma forma de respeito.",
+  "cta": "Manda pra quem sabe que palavras têm consequências.",
+  "cta_tipo": "envio",
+  "arquivo": "reels/EP-116.mp4",
+  "duracao_s": 37.33,
+  "sha256": "464db8ce3ea0ddf3bf549b4c08dba5d9087891d1e3abe969ca71f421964874bd",
+  "status": "aprovado",
+  "aprovado_por": "automatico",
+  "aprovado_em": "2026-12-16T01:10:49+00:00",
+  "prioridade": 50,
+  "publicado_em": null,
+  "instagram_media_id": null,
+  "criado_em": "2026-12-16T01:06:32+00:00",
+  "estilo": "aplicado_v1",
+  "curto": false,
+  "variante_aplicada": 0,
+  "render_receipt": {
+   "version": "cross-channel-2026-10-20-v1",
+   "engine_sha256": "fe591fb74b9ae6968985417854b1820a5067032e0c65d70f4b20edab48b5fa1a",
+   "editorial_sha256": "dbd367fd94e3849f35c2c5162b828e676f00a081f9a39d8d4bf045b1dc3805ee",
+   "video_sha256": "464db8ce3ea0ddf3bf549b4c08dba5d9087891d1e3abe969ca71f421964874bd",
+   "created_at": "2026-12-16T01:10:48.068344+00:00"
+  },
+  "renderizador": "hyperframes"
  }
 ]
