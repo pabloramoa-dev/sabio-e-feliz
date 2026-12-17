@@ -4238,5 +4238,28 @@
   },
   "metricas_24h": null,
   "metricas_72h": null
+ },
+ {
+  "id": "EP-097",
+  "referencia": "Provérbios 13:11",
+  "titulo": "Pouco a pouco",
+  "formato": "B",
+  "arquivo": "reels/EP-097.mp4",
+  "sha256": "0e491b00eaecaf29d7a551f7d07878ad6e5e4729791ec8057d74a803412cfd16",
+  "url_video": "https://raw.githubusercontent.com/pabloramoa-dev/sabio-e-feliz/main/reels/EP-097.mp4",
+  "instagram_media_id": "18357006280270082",
+  "publicado_em": "2026-12-17T17:42:12+00:00",
+  "commit": "7c4091dba19ff22583c0e2917bdadd2b612cedf6",
+  "execucao": "50116375843",
+  "tecnico": {
+   "duracao_s": 36.77,
+   "resolucao": "1080x1920",
+   "fps": "30/1",
+   "tamanho_mb": 26.4,
+   "codec_video": "h264",
+   "codec_audio": "aac"
+  },
+  "metricas_24h": null,
+  "metricas_72h": null
  }
 ]
