@@ -1,7 +1,7 @@
 {
  "fonte": "João Ferreira de Almeida — domínio público (Open Bibles)",
  "aviso": "As explicações são paráfrases editoriais, não tradução nem comentário confessional.",
- "total": 114,
+ "total": 115,
  "carrosseis": [
   {
    "id": "CAR-001",
@@ -6186,6 +6186,60 @@
    "instagram_media_id": null,
    "criado_em": "2026-12-16T15:58:03+00:00",
    "produzido_em": "2026-12-16T16:02:21+00:00"
+  },
+  {
+   "id": "CAR-115",
+   "origem": "reserva",
+   "formato": "D",
+   "referencias": [
+    "PRO-24-12",
+    "PRO-24-13",
+    "PRO-24-15"
+   ],
+   "referencia_exibida": "Provérbios 24",
+   "capitulo": 24,
+   "texto_biblico": "Se disseres: Eis que não o sabemos; porventura aquele que pesa os corações não o percebe? e aquele que guarda a tua vida não o sabe? e não retribuirá a cada um conforme a sua obra?",
+   "versiculos": [
+    {
+     "referencia": "Provérbios 24:12",
+     "texto": "Se disseres: Eis que não o sabemos; porventura aquele que pesa os corações não o percebe? e aquele que guarda a tua vida não o sabe? e não retribuirá a cada um conforme a sua obra?"
+    },
+    {
+     "referencia": "Provérbios 24:13",
+     "texto": "Come mel, filho meu, porque é bom, e do favo de mel, que é doce ao teu paladar."
+    },
+    {
+     "referencia": "Provérbios 24:15",
+     "texto": "Não te ponhas de emboscada, ó ímpio, contra a habitação do justo; nem assoles a sua pousada."
+    }
+   ],
+   "tema": "leitura",
+   "titulo": "Três de Provérbios 24",
+   "gancho": "Três versículos do mesmo capítulo, sem comentário. Só o texto.",
+   "pergunta": "Qual dos três você leva para hoje?",
+   "cta": "Leia Provérbios 24 inteiro hoje.",
+   "rosto": "assets/marca/sabio-rosto.png",
+   "arquivos": [
+    "carrosseis/CAR-115/CAR-115-01.jpg",
+    "carrosseis/CAR-115/CAR-115-02.jpg",
+    "carrosseis/CAR-115/CAR-115-03.jpg",
+    "carrosseis/CAR-115/CAR-115-04.jpg",
+    "carrosseis/CAR-115/CAR-115-05.jpg"
+   ],
+   "sha256": {
+    "carrosseis/CAR-115/CAR-115-01.jpg": "76eaafa5727bfd9264a8b1d8c5bdf887c63a5ec143bea4ce254af672d2fc2f5d",
+    "carrosseis/CAR-115/CAR-115-02.jpg": "d8365297f64a14efeb8c86ac9a0e31eceaa9e5d8adc8a19e530b5dece57c8119",
+    "carrosseis/CAR-115/CAR-115-03.jpg": "1349d343a96f0e41ee174b7a09bbeadb5ae8826d00cc0c6f3b383f841863bad9",
+    "carrosseis/CAR-115/CAR-115-04.jpg": "f635d2b0a47e962363ad462299b35226042a2a77c9f5fe725f48e57ec81fd276",
+    "carrosseis/CAR-115/CAR-115-05.jpg": "e28f8a187dabc4cc7a236492c31f4c04bb79cdd14777e0858739760c7a689d68"
+   },
+   "status": "aprovado",
+   "aprovado_por": "automatico",
+   "aprovado_em": "2026-12-17T11:39:33+00:00",
+   "publicado_em": null,
+   "instagram_media_id": null,
+   "criado_em": "2026-12-17T11:39:31+00:00",
+   "produzido_em": "2026-12-17T11:39:33+00:00"
   }
  ]
 }
