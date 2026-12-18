@@ -1,7 +1,7 @@
 {
  "fonte": "João Ferreira de Almeida — domínio público (Open Bibles)",
  "aviso": "As explicações são paráfrases editoriais, não tradução nem comentário confessional.",
- "total": 115,
+ "total": 116,
  "carrosseis": [
   {
    "id": "CAR-001",
@@ -6240,6 +6240,60 @@
    "instagram_media_id": null,
    "criado_em": "2026-12-17T11:39:31+00:00",
    "produzido_em": "2026-12-17T11:39:33+00:00"
+  },
+  {
+   "id": "CAR-116",
+   "origem": "reserva",
+   "formato": "D",
+   "referencias": [
+    "PRO-10-01",
+    "PRO-10-08",
+    "PRO-10-28"
+   ],
+   "referencia_exibida": "Provérbios 10",
+   "capitulo": 10,
+   "texto_biblico": "Provérbios de Salomão. Um filho sábio alegra a seu pai; mas um filho insensato é a tristeza de sua mae.",
+   "versiculos": [
+    {
+     "referencia": "Provérbios 10:1",
+     "texto": "Provérbios de Salomão. Um filho sábio alegra a seu pai; mas um filho insensato é a tristeza de sua mae."
+    },
+    {
+     "referencia": "Provérbios 10:8",
+     "texto": "O sábio de coração aceita os mandamentos; mas o insensato palra dor cairá."
+    },
+    {
+     "referencia": "Provérbios 10:28",
+     "texto": "A esperança dos justos é alegria; mas a expectação dos ímpios perecerá."
+    }
+   ],
+   "tema": "leitura",
+   "titulo": "Três de Provérbios 10",
+   "gancho": "Três versículos do mesmo capítulo, sem comentário. Só o texto.",
+   "pergunta": "Qual dos três você leva para hoje?",
+   "cta": "Leia Provérbios 10 inteiro hoje.",
+   "rosto": "assets/marca/sabio-rosto.png",
+   "arquivos": [
+    "carrosseis/CAR-116/CAR-116-01.jpg",
+    "carrosseis/CAR-116/CAR-116-02.jpg",
+    "carrosseis/CAR-116/CAR-116-03.jpg",
+    "carrosseis/CAR-116/CAR-116-04.jpg",
+    "carrosseis/CAR-116/CAR-116-05.jpg"
+   ],
+   "sha256": {
+    "carrosseis/CAR-116/CAR-116-01.jpg": "f49f3cc775bb4f0aebf67436a5c48f9575249e0fff6b47340ef9720d2728d1f0",
+    "carrosseis/CAR-116/CAR-116-02.jpg": "2241845f5e28e1dce87e12e1a3205f6d449f79f2175b92601eb97bb750ba5cb7",
+    "carrosseis/CAR-116/CAR-116-03.jpg": "ed1c8376da85d3f7dcbe8c53c3c50c19146961a3554b7fe13f814e4e03f93c9a",
+    "carrosseis/CAR-116/CAR-116-04.jpg": "990da841a01f17c8e3383c5a8f1f103b0f51067a276e9b352da21a50645e3985",
+    "carrosseis/CAR-116/CAR-116-05.jpg": "085eb8d99852e80261efd8d8f497028d19a874146b7b42d9fd12a7ea7c07751e"
+   },
+   "status": "aprovado",
+   "aprovado_por": "automatico",
+   "aprovado_em": "2026-12-18T11:20:18+00:00",
+   "publicado_em": null,
+   "instagram_media_id": null,
+   "criado_em": "2026-12-18T11:16:10+00:00",
+   "produzido_em": "2026-12-18T11:20:18+00:00"
   }
  ]
 }
