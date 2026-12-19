@@ -3813,5 +3813,43 @@
    "created_at": "2026-12-18T11:20:17.005411+00:00"
   },
   "renderizador": "hyperframes"
+ },
+ {
+  "id": "EP-119",
+  "origem": "reserva",
+  "referencias": [
+   "PRO-15-01"
+  ],
+  "referencia_exibida": "Provérbios 15:1",
+  "texto_biblico": "A resposta branda desvia o furor, mas a palavra dura suscita a ira.",
+  "formato": "A",
+  "tema": "palavras",
+  "titulo": "Antes de enviar",
+  "gancho": "Você ia mandar essa mensagem com raiva?",
+  "reflexao": "Imagine que alguém da sua família responde com irritação. Você já está cansado e sente vontade de falar no mesmo tom. Mas isso pode transformar um problema pequeno numa discussão.",
+  "aplicacao": "Experimente dizer: Quero entender o que houve, mas vamos conversar com calma. Você pode estabelecer limites e discordar sem ofender. A resposta tranquila não é fraqueza; é uma escolha.",
+  "cta": "Manda pra alguém com quem vale a pena conversar com calma.",
+  "cta_tipo": "envio",
+  "arquivo": "reels/EP-119.mp4",
+  "duracao_s": 41.27,
+  "sha256": "86d9d60825b41d0ad088af35efc3d6df2ae25154bb85ad525e11e4dca4567095",
+  "status": "aprovado",
+  "aprovado_por": "automatico",
+  "aprovado_em": "2026-12-19T10:48:28+00:00",
+  "prioridade": 50,
+  "publicado_em": null,
+  "instagram_media_id": null,
+  "criado_em": "2026-12-19T10:44:30+00:00",
+  "estilo": "aplicado_v1",
+  "curto": false,
+  "variante_aplicada": 0,
+  "render_receipt": {
+   "version": "cross-channel-2026-10-20-v1",
+   "engine_sha256": "fe591fb74b9ae6968985417854b1820a5067032e0c65d70f4b20edab48b5fa1a",
+   "editorial_sha256": "73798c56f8ff661a8fb6796d075026f76176252dba8294f265cec632f10f0862",
+   "video_sha256": "86d9d60825b41d0ad088af35efc3d6df2ae25154bb85ad525e11e4dca4567095",
+   "created_at": "2026-12-19T10:48:27.355503+00:00"
+  },
+  "renderizador": "hyperframes"
  }
 ]

@@ -1,7 +1,7 @@
 {
  "fonte": "João Ferreira de Almeida — domínio público (Open Bibles)",
  "aviso": "As explicações são paráfrases editoriais, não tradução nem comentário confessional.",
- "total": 116,
+ "total": 117,
  "carrosseis": [
   {
    "id": "CAR-001",
@@ -6294,6 +6294,60 @@
    "instagram_media_id": null,
    "criado_em": "2026-12-18T11:16:10+00:00",
    "produzido_em": "2026-12-18T11:20:18+00:00"
+  },
+  {
+   "id": "CAR-117",
+   "origem": "reserva",
+   "formato": "D",
+   "referencias": [
+    "PRO-13-12",
+    "PRO-13-20",
+    "PRO-13-22"
+   ],
+   "referencia_exibida": "Provérbios 13",
+   "capitulo": 13,
+   "texto_biblico": "A esperança adiada entristece o coração; mas o desejo cumprido é árvore devida.",
+   "versiculos": [
+    {
+     "referencia": "Provérbios 13:12",
+     "texto": "A esperança adiada entristece o coração; mas o desejo cumprido é árvore devida."
+    },
+    {
+     "referencia": "Provérbios 13:20",
+     "texto": "Quem anda com os sábios será sábio; mas o companheiro dos tolos sofre aflição."
+    },
+    {
+     "referencia": "Provérbios 13:22",
+     "texto": "O homem de bem deixa uma herança aos filhos de seus filhos; a riqueza do pecador, porém, é reservada para o justo."
+    }
+   ],
+   "tema": "leitura",
+   "titulo": "Três de Provérbios 13",
+   "gancho": "Três versículos do mesmo capítulo, sem comentário. Só o texto.",
+   "pergunta": "Qual dos três você leva para hoje?",
+   "cta": "Leia Provérbios 13 inteiro hoje.",
+   "rosto": "assets/marca/sabio-rosto.png",
+   "arquivos": [
+    "carrosseis/CAR-117/CAR-117-01.jpg",
+    "carrosseis/CAR-117/CAR-117-02.jpg",
+    "carrosseis/CAR-117/CAR-117-03.jpg",
+    "carrosseis/CAR-117/CAR-117-04.jpg",
+    "carrosseis/CAR-117/CAR-117-05.jpg"
+   ],
+   "sha256": {
+    "carrosseis/CAR-117/CAR-117-01.jpg": "7da34704b5f07436e5ba82a727630100d305a8133b2e8e3b99f8244f270eed54",
+    "carrosseis/CAR-117/CAR-117-02.jpg": "185cea5440089eb8c807c053a214f9e13f26e24ccd8b38750cb3f9fd4b17fbd1",
+    "carrosseis/CAR-117/CAR-117-03.jpg": "bf3cc65b8bea7815cad4741fa6c5d76456e0ba30969db37f331eb5dc01b89af2",
+    "carrosseis/CAR-117/CAR-117-04.jpg": "fcfa50348a5e209a5350f907692224df23c860782fc6ad70eb91dea11896a437",
+    "carrosseis/CAR-117/CAR-117-05.jpg": "a9f9f5998722140b96b8aba2bcbfc75cb9e4c730350badfb05a8ebfc216f07ab"
+   },
+   "status": "aprovado",
+   "aprovado_por": "automatico",
+   "aprovado_em": "2026-12-19T10:48:28+00:00",
+   "publicado_em": null,
+   "instagram_media_id": null,
+   "criado_em": "2026-12-19T10:44:30+00:00",
+   "produzido_em": "2026-12-19T10:48:28+00:00"
   }
  ]
 }
