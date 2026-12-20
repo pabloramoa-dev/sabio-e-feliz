@@ -3185,11 +3185,11 @@
   "cta": "Manda pra quem consegue alegrar um dia difícil.",
   "cta_tipo": "envio",
   "arquivo": "reels/EP-102.mp4",
-  "duracao_s": 33.17,
-  "sha256": "68e6c850cae90d10c771903ef58ff2f017c7543c6e270ec813e4f9b9337734dc",
+  "duracao_s": 37.97,
+  "sha256": "fe56f748d27550eabd1f4803839fdf4b66a78acf36a90ccb00de655053498caa",
   "status": "aprovado",
   "aprovado_por": "automatico",
-  "aprovado_em": "2026-11-23T16:02:13+00:00",
+  "aprovado_em": "2026-12-20T15:28:58+00:00",
   "prioridade": 50,
   "publicado_em": null,
   "instagram_media_id": null,
@@ -3199,10 +3199,10 @@
   "variante_aplicada": 1,
   "render_receipt": {
    "version": "cross-channel-2026-10-20-v1",
-   "engine_sha256": "bcb0c3dba29b6a4107b02273b5a494e74551e0457cd6172a36e8e0892b7346b6",
+   "engine_sha256": "fe591fb74b9ae6968985417854b1820a5067032e0c65d70f4b20edab48b5fa1a",
    "editorial_sha256": "8f07b775332ce3efd606bd23b444f5c07a602d31441ff2dd5bf05a7d29296006",
-   "video_sha256": "68e6c850cae90d10c771903ef58ff2f017c7543c6e270ec813e4f9b9337734dc",
-   "created_at": "2026-11-23T16:02:12.150392+00:00"
+   "video_sha256": "fe56f748d27550eabd1f4803839fdf4b66a78acf36a90ccb00de655053498caa",
+   "created_at": "2026-12-20T15:28:45.060659+00:00"
   },
   "renderizador": "hyperframes"
  },
