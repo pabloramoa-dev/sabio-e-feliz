@@ -1,7 +1,7 @@
 {
  "fonte": "João Ferreira de Almeida — domínio público (Open Bibles)",
  "aviso": "As explicações são paráfrases editoriais, não tradução nem comentário confessional.",
- "total": 117,
+ "total": 118,
  "carrosseis": [
   {
    "id": "CAR-001",
@@ -6348,6 +6348,60 @@
    "instagram_media_id": null,
    "criado_em": "2026-12-19T10:44:30+00:00",
    "produzido_em": "2026-12-19T10:48:28+00:00"
+  },
+  {
+   "id": "CAR-118",
+   "origem": "reserva",
+   "formato": "D",
+   "referencias": [
+    "PRO-24-11",
+    "PRO-24-28",
+    "PRO-24-29"
+   ],
+   "referencia_exibida": "Provérbios 24",
+   "capitulo": 24,
+   "texto_biblico": "Livra os que estão sendo levados à morte, detém os que vão tropeçando para a matança.",
+   "versiculos": [
+    {
+     "referencia": "Provérbios 24:11",
+     "texto": "Livra os que estão sendo levados à morte, detém os que vão tropeçando para a matança."
+    },
+    {
+     "referencia": "Provérbios 24:28",
+     "texto": "Não sejas testemunha sem causa contra o teu próximo; e não enganes com os teus lábios."
+    },
+    {
+     "referencia": "Provérbios 24:29",
+     "texto": "Não digas: Como ele me fez a mim, assim lhe farei a ele; pagarei a cada um segundo a sua obra."
+    }
+   ],
+   "tema": "leitura",
+   "titulo": "Três de Provérbios 24",
+   "gancho": "Três versículos do mesmo capítulo, sem comentário. Só o texto.",
+   "pergunta": "Qual dos três você leva para hoje?",
+   "cta": "Leia Provérbios 24 inteiro hoje.",
+   "rosto": "assets/marca/sabio-rosto.png",
+   "arquivos": [
+    "carrosseis/CAR-118/CAR-118-01.jpg",
+    "carrosseis/CAR-118/CAR-118-02.jpg",
+    "carrosseis/CAR-118/CAR-118-03.jpg",
+    "carrosseis/CAR-118/CAR-118-04.jpg",
+    "carrosseis/CAR-118/CAR-118-05.jpg"
+   ],
+   "sha256": {
+    "carrosseis/CAR-118/CAR-118-01.jpg": "c0d712d630f0cdff90373cf5b9d8dce4b7830d413687bbd942624c189befa314",
+    "carrosseis/CAR-118/CAR-118-02.jpg": "f9d5da833714ec1e88ae35b25a46de4e6cd65b3699870fcac1356517da692c84",
+    "carrosseis/CAR-118/CAR-118-03.jpg": "79a0c40b26478549a7111a010c0a14f55800df971349b311ca39b36832eaa04c",
+    "carrosseis/CAR-118/CAR-118-04.jpg": "8687a055d092bd12cadb1a39a6408415cadf8733ee2a1d3ed262253332746c58",
+    "carrosseis/CAR-118/CAR-118-05.jpg": "e28f8a187dabc4cc7a236492c31f4c04bb79cdd14777e0858739760c7a689d68"
+   },
+   "status": "aprovado",
+   "aprovado_por": "automatico",
+   "aprovado_em": "2026-12-21T13:00:55+00:00",
+   "publicado_em": null,
+   "instagram_media_id": null,
+   "criado_em": "2026-12-21T12:55:43+00:00",
+   "produzido_em": "2026-12-21T13:00:55+00:00"
   }
  ]
 }
