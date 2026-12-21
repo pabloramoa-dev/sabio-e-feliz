@@ -42,4 +42,4 @@ jobs:
             output/teste-hyperframes/teste.mp4
             output/teste-hyperframes/render.json
             output/teste-hyperframes/voz.tempos.json
-          retention-days: 14
+          retention-days: 3
