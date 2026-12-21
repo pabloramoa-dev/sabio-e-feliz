@@ -3148,10 +3148,10 @@
   "cta_tipo": "envio",
   "arquivo": "reels/EP-101.mp4",
   "duracao_s": 35.6,
-  "sha256": "c1127fe8bd9a6ebea206f62949eae44a8d07088beeb78ec5cb2ece5c39e958e4",
+  "sha256": "d3266086f313790aaecb75d53715a0c8cd07a9499f366b5398ed544a65523baa",
   "status": "aprovado",
   "aprovado_por": "automatico",
-  "aprovado_em": "2026-12-19T15:11:39+00:00",
+  "aprovado_em": "2026-12-21T19:37:02+00:00",
   "prioridade": 50,
   "publicado_em": null,
   "instagram_media_id": null,
@@ -3161,10 +3161,10 @@
   "variante_aplicada": 1,
   "render_receipt": {
    "version": "cross-channel-2026-10-20-v1",
-   "engine_sha256": "fe591fb74b9ae6968985417854b1820a5067032e0c65d70f4b20edab48b5fa1a",
+   "engine_sha256": "5ca7b190ceb54f60530468bd5835dffbb7d3b500af1cbfa5463624319b1ea297",
    "editorial_sha256": "7d513b506c421cb54aefcd7a86a16a3328eddc62bdc943140d952577da1ca085",
-   "video_sha256": "c1127fe8bd9a6ebea206f62949eae44a8d07088beeb78ec5cb2ece5c39e958e4",
-   "created_at": "2026-12-19T15:11:27.340621+00:00"
+   "video_sha256": "d3266086f313790aaecb75d53715a0c8cd07a9499f366b5398ed544a65523baa",
+   "created_at": "2026-12-21T19:26:20.048039+00:00"
   },
   "renderizador": "hyperframes"
  },
@@ -3186,10 +3186,10 @@
   "cta_tipo": "envio",
   "arquivo": "reels/EP-102.mp4",
   "duracao_s": 37.97,
-  "sha256": "fe56f748d27550eabd1f4803839fdf4b66a78acf36a90ccb00de655053498caa",
+  "sha256": "68f92ea78e1df2ff6a49c5e18625494f7adc1aa4a035a4d264e7e9e6589e01b1",
   "status": "aprovado",
   "aprovado_por": "automatico",
-  "aprovado_em": "2026-12-20T15:28:58+00:00",
+  "aprovado_em": "2026-12-21T19:37:02+00:00",
   "prioridade": 50,
   "publicado_em": null,
   "instagram_media_id": null,
@@ -3199,10 +3199,10 @@
   "variante_aplicada": 1,
   "render_receipt": {
    "version": "cross-channel-2026-10-20-v1",
-   "engine_sha256": "fe591fb74b9ae6968985417854b1820a5067032e0c65d70f4b20edab48b5fa1a",
+   "engine_sha256": "5ca7b190ceb54f60530468bd5835dffbb7d3b500af1cbfa5463624319b1ea297",
    "editorial_sha256": "8f07b775332ce3efd606bd23b444f5c07a602d31441ff2dd5bf05a7d29296006",
-   "video_sha256": "fe56f748d27550eabd1f4803839fdf4b66a78acf36a90ccb00de655053498caa",
-   "created_at": "2026-12-20T15:28:45.060659+00:00"
+   "video_sha256": "68f92ea78e1df2ff6a49c5e18625494f7adc1aa4a035a4d264e7e9e6589e01b1",
+   "created_at": "2026-12-21T19:31:30.380128+00:00"
   },
   "renderizador": "hyperframes"
  },
@@ -3223,11 +3223,11 @@
   "cta": "Manda pra quem está tentando deixar a procrastinação de lado.",
   "cta_tipo": "envio",
   "arquivo": "reels/EP-103.mp4",
-  "duracao_s": 34.47,
-  "sha256": "c448d801e73f8881a9a2635cd00f563fea036780c05b9f2f372e92b8b0d0daf9",
+  "duracao_s": 39.2,
+  "sha256": "ced5b6354500b3d6e74176ab97445523d64e6cb0d48908605bd4507084b27d41",
   "status": "aprovado",
   "aprovado_por": "automatico",
-  "aprovado_em": "2026-11-24T15:52:58+00:00",
+  "aprovado_em": "2026-12-21T19:37:02+00:00",
   "prioridade": 50,
   "publicado_em": null,
   "instagram_media_id": null,
@@ -3237,10 +3237,10 @@
   "variante_aplicada": 1,
   "render_receipt": {
    "version": "cross-channel-2026-10-20-v1",
-   "engine_sha256": "bcb0c3dba29b6a4107b02273b5a494e74551e0457cd6172a36e8e0892b7346b6",
+   "engine_sha256": "5ca7b190ceb54f60530468bd5835dffbb7d3b500af1cbfa5463624319b1ea297",
    "editorial_sha256": "f291a6639a00212985679ded9552687f60a5fe6f622a797e2c8210368ac61cc2",
-   "video_sha256": "c448d801e73f8881a9a2635cd00f563fea036780c05b9f2f372e92b8b0d0daf9",
-   "created_at": "2026-11-24T15:52:56.778103+00:00"
+   "video_sha256": "ced5b6354500b3d6e74176ab97445523d64e6cb0d48908605bd4507084b27d41",
+   "created_at": "2026-12-21T19:36:43.289771+00:00"
   },
   "renderizador": "hyperframes"
  },
