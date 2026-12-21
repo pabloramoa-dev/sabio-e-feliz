@@ -14,7 +14,7 @@ def main():
     records = json.loads((root / "conteudo/publicados.json").read_text())
     fila = json.loads((root / "conteudo/fila.json").read_text())
     por_arquivo = {item.get("arquivo"): item for item in fila if item.get("arquivo")}
-    cutoff = datetime.now(timezone.utc) - timedelta(days=7)
+    cutoff = datetime.now(timezone.utc) - timedelta(days=5)
     latest = {}
     for row in records:
         name = row.get("arquivo", "")
@@ -30,7 +30,7 @@ def main():
             latest[name] = (date, row)
     files = []
     for name, (date, row) in sorted(latest.items()):
-        if date > cutoff or not row.get("instagram_media_id") or row.get("ensaio"):
+        if date >= cutoff or not row.get("instagram_media_id") or row.get("ensaio"):
             continue
         item = por_arquivo.get(name)
         if not item or item.get("status") != "publicado" or item.get("instagram_media_id") != row.get("instagram_media_id") or item.get("sha256") != row.get("sha256"):

@@ -1,4 +1,4 @@
-name: Limpeza confirmada de Reels (sete dias)
+name: Limpeza confirmada de Reels (cinco dias)
 on:
   schedule:
     - cron: "10 8 * * *"
@@ -41,5 +41,5 @@ jobs:
           git diff --cached --quiet && exit 0
           git config user.name "sabio-bot"
           git config user.email "actions@github.com"
-          git commit -m "limpeza: Reels confirmados há sete dias [skip ci]"
+          git commit -m "limpeza: Reels confirmados há cinco dias [skip ci]"
           git push origin HEAD:main
