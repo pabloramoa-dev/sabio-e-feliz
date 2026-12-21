@@ -12,6 +12,8 @@ def main():
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
     records = json.loads((root / "conteudo/publicados.json").read_text())
+    fila = json.loads((root / "conteudo/fila.json").read_text())
+    por_arquivo = {item.get("arquivo"): item for item in fila if item.get("arquivo")}
     cutoff = datetime.now(timezone.utc) - timedelta(days=7)
     latest = {}
     for row in records:
@@ -29,6 +31,9 @@ def main():
     files = []
     for name, (date, row) in sorted(latest.items()):
         if date > cutoff or not row.get("instagram_media_id") or row.get("ensaio"):
+            continue
+        item = por_arquivo.get(name)
+        if not item or item.get("status") != "publicado" or item.get("instagram_media_id") != row.get("instagram_media_id") or item.get("sha256") != row.get("sha256"):
             continue
         p = root / name
         if p.is_symlink() or not p.is_file() or p.resolve().parent != root / "reels":

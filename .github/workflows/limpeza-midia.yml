@@ -1,22 +1,45 @@
-name: Auditoria de Reels publicados (sem exclusão)
+name: Limpeza confirmada de Reels (sete dias)
 on:
   schedule:
     - cron: "10 8 * * *"
   workflow_dispatch:
+    inputs:
+      aplicar:
+        type: boolean
+        description: "Excluir apenas vídeos com confirmação e SHA-256 válido"
+        default: false
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: sabioefeliz-limpeza
   cancel-in-progress: false
 jobs:
-  simular:
+  limpar:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            estudio/limpeza_confirmada.py
+            conteudo/publicados.json
+            conteudo/fila.json
+            reels
+          sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Simular com comprovante, SHA-256 e retenção de sete dias
-        run: python estudio/limpeza_confirmada.py
+      - name: Simular e registrar
+        run: python estudio/limpeza_confirmada.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Aplicar somente após a simulação
+        if: github.event_name == 'schedule' || inputs.aplicar
+        run: |
+          python estudio/limpeza_confirmada.py --aplicar | tee -a "$GITHUB_STEP_SUMMARY"
+          git add -u -- reels
+          git diff --cached --quiet && exit 0
+          git config user.name "sabio-bot"
+          git config user.email "actions@github.com"
+          git commit -m "limpeza: Reels confirmados há sete dias [skip ci]"
+          git push origin HEAD:main
