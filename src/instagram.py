@@ -69,7 +69,7 @@ class Publicador:
                 "video_url": url_video,
                 **({"cover_url": cover_url} if cover_url else {}),
                 "caption": legenda,
-                "share_to_feed": "true",
+                "share_to_feed": "true", "is_ai_generated": "true",
                 "access_token": self.cfg.ig_token,
             },
             timeout=TIMEOUT,
@@ -100,7 +100,7 @@ class Publicador:
         r = self._request("POST",
             f"{self.cfg.base_conta}/media",
             data={
-                "media_type": "CAROUSEL",
+                "media_type": "CAROUSEL", "is_ai_generated": "true",
                 "children": ",".join(filhos),
                 "caption": legenda,
                 "access_token": self.cfg.ig_token,
