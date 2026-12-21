@@ -88,22 +88,25 @@ jobs:
       - name: Conferir as duas filas
         run: python -m src.conferir
 
-      - uses: actions/upload-artifact@v4
-        if: always()
-        # A disponibilidade da mídia NÃO depende do armazenamento temporário
-        # de artefatos: o MP4 validado será gravado no repositório em "Commitar".
-        continue-on-error: true
-        with:
-          name: reabastecimento-${{ github.run_id }}
-          path: |
-            reels/*.mp4
-            carrosseis/**/*.jpg
-          retention-days: 14
-
       - name: Commitar
+        id: persistir
         run: |
           git config user.name "sabio-bot"
           git config user.email "actions@github.com"
           git add reels carrosseis conteudo
           git diff --cached --quiet || git commit -m "piloto automático: reserva reabastecida [skip ci]"
           git push
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        # A disponibilidade da mídia NÃO depende do armazenamento temporário
+        # de artefatos: o MP4 validado foi gravado em "Commitar" quando a etapa teve êxito.
+        # Se falhou, mantenha o backup de recuperação por 14 dias.
+        continue-on-error: true
+        with:
+          name: reabastecimento-${{ github.run_id }}
+          path: |
+            reels/*.mp4
+            carrosseis/**/*.jpg
+          retention-days: ${{ steps.persistir.outcome == 'success' && 3 || 14 }}
+
