@@ -1,7 +1,7 @@
 {
  "fonte": "João Ferreira de Almeida — domínio público (Open Bibles)",
  "aviso": "As explicações são paráfrases editoriais, não tradução nem comentário confessional.",
- "total": 118,
+ "total": 119,
  "carrosseis": [
   {
    "id": "CAR-001",
@@ -6402,6 +6402,60 @@
    "instagram_media_id": null,
    "criado_em": "2026-12-21T12:55:43+00:00",
    "produzido_em": "2026-12-21T13:00:55+00:00"
+  },
+  {
+   "id": "CAR-119",
+   "origem": "reserva",
+   "formato": "D",
+   "referencias": [
+    "PRO-01-19",
+    "PRO-01-20",
+    "PRO-01-22"
+   ],
+   "referencia_exibida": "Provérbios 1",
+   "capitulo": 1,
+   "texto_biblico": "Tais são as veredas de todo aquele que se entrega à cobiça; ela tira a vida dos que a possuem.",
+   "versiculos": [
+    {
+     "referencia": "Provérbios 1:19",
+     "texto": "Tais são as veredas de todo aquele que se entrega à cobiça; ela tira a vida dos que a possuem."
+    },
+    {
+     "referencia": "Provérbios 1:20",
+     "texto": "A suprema sabedoria altissonantemente clama nas ruas; nas praças levanta a sua voz."
+    },
+    {
+     "referencia": "Provérbios 1:22",
+     "texto": "Até quando, ó estúpidos, amareis a estupidez? e até quando se deleitarão no escárnio os escarnecedores, e odiarão os insensatos o conhecimento?"
+    }
+   ],
+   "tema": "leitura",
+   "titulo": "Três de Provérbios 1",
+   "gancho": "Três versículos do mesmo capítulo, sem comentário. Só o texto.",
+   "pergunta": "Qual dos três você leva para hoje?",
+   "cta": "Leia Provérbios 1 inteiro hoje.",
+   "rosto": "assets/marca/sabio-rosto.png",
+   "arquivos": [
+    "carrosseis/CAR-119/CAR-119-01.jpg",
+    "carrosseis/CAR-119/CAR-119-02.jpg",
+    "carrosseis/CAR-119/CAR-119-03.jpg",
+    "carrosseis/CAR-119/CAR-119-04.jpg",
+    "carrosseis/CAR-119/CAR-119-05.jpg"
+   ],
+   "sha256": {
+    "carrosseis/CAR-119/CAR-119-01.jpg": "8a9c677506109459bf5a37ccf4ded16a9df52890442cf4ce9af75bdf242cc1a8",
+    "carrosseis/CAR-119/CAR-119-02.jpg": "6ee3e09dd2b2400d8576b79e50b877215c6fb741ac0860dd240f2c41ed1e6e06",
+    "carrosseis/CAR-119/CAR-119-03.jpg": "0f9e40ec375041f519298abaf5d06227ecc950a172762da39c2cb2b6c0c30805",
+    "carrosseis/CAR-119/CAR-119-04.jpg": "87a540da7223f06dd8a8ed7a4c431caab67e0ce4dfca22a8ec50fba770d1ba46",
+    "carrosseis/CAR-119/CAR-119-05.jpg": "515489b807939705b6e07a7bf890ace5a81995c93297d347e51f6798b3a5e450"
+   },
+   "status": "aprovado",
+   "aprovado_por": "automatico",
+   "aprovado_em": "2026-12-22T12:43:36+00:00",
+   "publicado_em": null,
+   "instagram_media_id": null,
+   "criado_em": "2026-12-22T12:39:36+00:00",
+   "produzido_em": "2026-12-22T12:43:36+00:00"
   }
  ]
 }

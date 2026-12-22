@@ -3927,5 +3927,43 @@
    "created_at": "2026-12-21T13:00:54.153560+00:00"
   },
   "renderizador": "hyperframes"
+ },
+ {
+  "id": "EP-122",
+  "origem": "reserva",
+  "referencias": [
+   "PRO-06-06"
+  ],
+  "referencia_exibida": "Provérbios 6:6",
+  "texto_biblico": "Vai ter com a formiga, ó preguiçoso, considera os seus caminhos, e sê sábio;",
+  "formato": "B",
+  "tema": "disciplina",
+  "titulo": "A tarefa pequena",
+  "gancho": "Essa tarefa ficou para amanhã de novo?",
+  "reflexao": "A louça se acumula, a roupa fica por guardar e você pensa: faço tudo amanhã. Quando chega o dia seguinte, a tarefa parece ainda maior. Pequenas obrigações ignoradas acabam pesando demais.",
+  "aplicacao": "Escolha uma tarefa simples que está parada e faça só os primeiros cinco minutos. Depois decida se continua. O importante é começar, mesmo sem vontade.",
+  "cta": "Manda pra quem está tentando deixar a procrastinação de lado.",
+  "cta_tipo": "envio",
+  "arquivo": "reels/EP-122.mp4",
+  "duracao_s": 40.47,
+  "sha256": "a2bf257189524eaaaf2e0eb23a373e810c64dbb027b2a2b48a06e93e4c303e3a",
+  "status": "aprovado",
+  "aprovado_por": "automatico",
+  "aprovado_em": "2026-12-22T12:43:36+00:00",
+  "prioridade": 50,
+  "publicado_em": null,
+  "instagram_media_id": null,
+  "criado_em": "2026-12-22T12:39:36+00:00",
+  "estilo": "aplicado_v1",
+  "curto": false,
+  "variante_aplicada": 0,
+  "render_receipt": {
+   "version": "cross-channel-2026-10-20-v1",
+   "engine_sha256": "5ca7b190ceb54f60530468bd5835dffbb7d3b500af1cbfa5463624319b1ea297",
+   "editorial_sha256": "adc2e38ec48be5dbc731bb26d33fbe9812394e81dc61e8b38342da3ab2bb5330",
+   "video_sha256": "a2bf257189524eaaaf2e0eb23a373e810c64dbb027b2a2b48a06e93e4c303e3a",
+   "created_at": "2026-12-22T12:43:35.193778+00:00"
+  },
+  "renderizador": "hyperframes"
  }
 ]
