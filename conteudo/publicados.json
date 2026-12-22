@@ -4405,7 +4405,18 @@
    "compartilhamentos_por_1000_alcancados": 0.0,
    "coletado_em": "2026-12-20T18:59:02+00:00"
   },
-  "metricas_72h": null
+  "metricas_72h": {
+   "reach": 32,
+   "shares": 0,
+   "saved": 1,
+   "comments": 0,
+   "likes": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 1704,
+   "ig_reels_video_view_total_time": 56254,
+   "compartilhamentos_por_1000_alcancados": 0.0,
+   "coletado_em": "2026-12-22T20:38:42+00:00"
+  }
  },
  {
   "id": "EP-100",
