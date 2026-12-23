@@ -1,7 +1,7 @@
 {
  "fonte": "João Ferreira de Almeida — domínio público (Open Bibles)",
  "aviso": "As explicações são paráfrases editoriais, não tradução nem comentário confessional.",
- "total": 119,
+ "total": 120,
  "carrosseis": [
   {
    "id": "CAR-001",
@@ -6456,6 +6456,60 @@
    "instagram_media_id": null,
    "criado_em": "2026-12-22T12:39:36+00:00",
    "produzido_em": "2026-12-22T12:43:36+00:00"
+  },
+  {
+   "id": "CAR-120",
+   "origem": "reserva",
+   "formato": "D",
+   "referencias": [
+    "PRO-26-15",
+    "PRO-26-17",
+    "PRO-26-24"
+   ],
+   "referencia_exibida": "Provérbios 26",
+   "capitulo": 26,
+   "texto_biblico": "O preguiçoso esconde a sua mão no prato, e nem ao menos quer levá-la de novo à boca.",
+   "versiculos": [
+    {
+     "referencia": "Provérbios 26:15",
+     "texto": "O preguiçoso esconde a sua mão no prato, e nem ao menos quer levá-la de novo à boca."
+    },
+    {
+     "referencia": "Provérbios 26:17",
+     "texto": "O que, passando, se mete em questão alheia é como aquele que toma um cão pelas orelhas."
+    },
+    {
+     "referencia": "Provérbios 26:24",
+     "texto": "Aquele que odeia dissimula com os seus lábios; mas no seu interior entesoura o engano."
+    }
+   ],
+   "tema": "leitura",
+   "titulo": "Três de Provérbios 26",
+   "gancho": "Três versículos do mesmo capítulo, sem comentário. Só o texto.",
+   "pergunta": "Qual dos três você leva para hoje?",
+   "cta": "Leia Provérbios 26 inteiro hoje.",
+   "rosto": "assets/marca/sabio-rosto.png",
+   "arquivos": [
+    "carrosseis/CAR-120/CAR-120-01.jpg",
+    "carrosseis/CAR-120/CAR-120-02.jpg",
+    "carrosseis/CAR-120/CAR-120-03.jpg",
+    "carrosseis/CAR-120/CAR-120-04.jpg",
+    "carrosseis/CAR-120/CAR-120-05.jpg"
+   ],
+   "sha256": {
+    "carrosseis/CAR-120/CAR-120-01.jpg": "54e83f98b1e9db3d55bb21517c0c32daf7cb3ff36a1045da3ea98b239ddbe5d6",
+    "carrosseis/CAR-120/CAR-120-02.jpg": "7baae288e223229dc272dba733a5c10ded72519538b6ea63731f419eab114731",
+    "carrosseis/CAR-120/CAR-120-03.jpg": "3069a35c20e5125f084d099c339dc0704466d3d35f6b983e8e1edbcdb89f8774",
+    "carrosseis/CAR-120/CAR-120-04.jpg": "1f55d32f98cd1437168dc2252f6a6e569c938719e3a22ff049eff967d0daee9d",
+    "carrosseis/CAR-120/CAR-120-05.jpg": "4617aade5da582f0e7f7b5a451ef25466660f32bd31adf6bc32da259eff22e5c"
+   },
+   "status": "aprovado",
+   "aprovado_por": "automatico",
+   "aprovado_em": "2026-12-23T12:20:06+00:00",
+   "publicado_em": null,
+   "instagram_media_id": null,
+   "criado_em": "2026-12-23T12:15:42+00:00",
+   "produzido_em": "2026-12-23T12:20:05+00:00"
   }
  ]
 }
