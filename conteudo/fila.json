@@ -3337,11 +3337,11 @@
   "cta": "Manda pra quem está tentando deixar uma mágoa para trás.",
   "cta_tipo": "envio",
   "arquivo": "reels/EP-106.mp4",
-  "duracao_s": 35.17,
-  "sha256": "93b2a7a4b06a6083fab2eaadb2425bae1214bf223bb76f4ffd9e787d6b8401d5",
+  "duracao_s": 39.97,
+  "sha256": "d2c49414aaaaec4830c55804296a0b845f587ebd9794aa31d12a5c2e6b08f320",
   "status": "aprovado",
   "aprovado_por": "automatico",
-  "aprovado_em": "2026-11-27T15:04:54+00:00",
+  "aprovado_em": "2026-12-24T16:49:04+00:00",
   "prioridade": 50,
   "publicado_em": null,
   "instagram_media_id": null,
@@ -3351,10 +3351,10 @@
   "variante_aplicada": 1,
   "render_receipt": {
    "version": "cross-channel-2026-10-20-v1",
-   "engine_sha256": "bcb0c3dba29b6a4107b02273b5a494e74551e0457cd6172a36e8e0892b7346b6",
+   "engine_sha256": "5ca7b190ceb54f60530468bd5835dffbb7d3b500af1cbfa5463624319b1ea297",
    "editorial_sha256": "0dceb0bfa90689f5e18f614bb31e2bf8effaef419c7673e88d20c1df0ecf317c",
-   "video_sha256": "93b2a7a4b06a6083fab2eaadb2425bae1214bf223bb76f4ffd9e787d6b8401d5",
-   "created_at": "2026-11-27T15:04:52.506907+00:00"
+   "video_sha256": "d2c49414aaaaec4830c55804296a0b845f587ebd9794aa31d12a5c2e6b08f320",
+   "created_at": "2026-12-24T16:48:50.679412+00:00"
   },
   "renderizador": "hyperframes"
  },
