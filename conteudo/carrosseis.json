@@ -1,7 +1,7 @@
 {
  "fonte": "João Ferreira de Almeida — domínio público (Open Bibles)",
  "aviso": "As explicações são paráfrases editoriais, não tradução nem comentário confessional.",
- "total": 120,
+ "total": 121,
  "carrosseis": [
   {
    "id": "CAR-001",
@@ -6510,6 +6510,60 @@
    "instagram_media_id": null,
    "criado_em": "2026-12-23T12:15:42+00:00",
    "produzido_em": "2026-12-23T12:20:05+00:00"
+  },
+  {
+   "id": "CAR-121",
+   "origem": "reserva",
+   "formato": "D",
+   "referencias": [
+    "PRO-21-18",
+    "PRO-21-22",
+    "PRO-21-31"
+   ],
+   "referencia_exibida": "Provérbios 21",
+   "capitulo": 21,
+   "texto_biblico": "Resgate para o justo é o ímpio; e em lugar do reto ficará o prevaricador.",
+   "versiculos": [
+    {
+     "referencia": "Provérbios 21:18",
+     "texto": "Resgate para o justo é o ímpio; e em lugar do reto ficará o prevaricador."
+    },
+    {
+     "referencia": "Provérbios 21:22",
+     "texto": "O sábio escala a cidade dos valentes, e derriba a fortaleza em que ela confia."
+    },
+    {
+     "referencia": "Provérbios 21:31",
+     "texto": "O cavalo prepara-se para o dia da batalha; mas do Senhor vem a vitória."
+    }
+   ],
+   "tema": "leitura",
+   "titulo": "Três de Provérbios 21",
+   "gancho": "Três versículos do mesmo capítulo, sem comentário. Só o texto.",
+   "pergunta": "Qual dos três você leva para hoje?",
+   "cta": "Leia Provérbios 21 inteiro hoje.",
+   "rosto": "assets/marca/sabio-rosto.png",
+   "arquivos": [
+    "carrosseis/CAR-121/CAR-121-01.jpg",
+    "carrosseis/CAR-121/CAR-121-02.jpg",
+    "carrosseis/CAR-121/CAR-121-03.jpg",
+    "carrosseis/CAR-121/CAR-121-04.jpg",
+    "carrosseis/CAR-121/CAR-121-05.jpg"
+   ],
+   "sha256": {
+    "carrosseis/CAR-121/CAR-121-01.jpg": "27dc3b1b5fbb60d1190fa30ae874bd62da63c36c6a0ce3142ddd3db4ce11f83c",
+    "carrosseis/CAR-121/CAR-121-02.jpg": "a9d31ce12c960717e3519a2a8f139ec027a472d6ed6a4df8f03679a22c349f5d",
+    "carrosseis/CAR-121/CAR-121-03.jpg": "c1f3ef21c357bf665f8fd378cc81983ba92548418683cd7fd9fc08cb01aa6dea",
+    "carrosseis/CAR-121/CAR-121-04.jpg": "6a2762f74d514523c099cba084c8e04ff3eaf5a174bf051bbc757e787bb4a9b7",
+    "carrosseis/CAR-121/CAR-121-05.jpg": "1de2a61bc6d2e3ba79ed7abaa873a6d38f7575c0cf61abcff2caf385b11c7a97"
+   },
+   "status": "aprovado",
+   "aprovado_por": "automatico",
+   "aprovado_em": "2026-12-24T12:27:04+00:00",
+   "publicado_em": null,
+   "instagram_media_id": null,
+   "criado_em": "2026-12-24T12:23:53+00:00",
+   "produzido_em": "2026-12-24T12:27:04+00:00"
   }
  ]
 }

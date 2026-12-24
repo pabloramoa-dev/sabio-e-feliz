@@ -4003,5 +4003,43 @@
    "created_at": "2026-12-23T12:20:04.674016+00:00"
   },
   "renderizador": "hyperframes"
+ },
+ {
+  "id": "EP-124",
+  "origem": "reserva",
+  "referencias": [
+   "PRO-12-25"
+  ],
+  "referencia_exibida": "Provérbios 12:25",
+  "texto_biblico": "A ansiedade no coração do homem o abate; mas uma boa palavra o alegra.",
+  "formato": "C",
+  "tema": "generosidade",
+  "titulo": "Uma boa palavra",
+  "gancho": "Você sabe quem está carregando peso em silêncio?",
+  "reflexao": "Uma colega parece cansada e responde tudo com poucas palavras. Você não sabe o que ela está enfrentando. Um comentário duro pode piorar o dia; uma palavra cuidadosa pode abrir espaço.",
+  "aplicacao": "Pergunte sem pressionar: Está tudo bem? Posso ajudar em alguma coisa? Às vezes a pessoa precisa mais de acolhimento do que de um conselho.",
+  "cta": "Manda pra quem precisa de uma boa palavra hoje.",
+  "cta_tipo": "envio",
+  "arquivo": "reels/EP-124.mp4",
+  "duracao_s": 38.3,
+  "sha256": "a3090ef84bef677814189b61a849fdb69234180b1f9d95c40fb84f6f12807f9c",
+  "status": "aprovado",
+  "aprovado_por": "automatico",
+  "aprovado_em": "2026-12-24T12:27:04+00:00",
+  "prioridade": 50,
+  "publicado_em": null,
+  "instagram_media_id": null,
+  "criado_em": "2026-12-24T12:23:53+00:00",
+  "estilo": "aplicado_v1",
+  "curto": false,
+  "variante_aplicada": 0,
+  "render_receipt": {
+   "version": "cross-channel-2026-10-20-v1",
+   "engine_sha256": "5ca7b190ceb54f60530468bd5835dffbb7d3b500af1cbfa5463624319b1ea297",
+   "editorial_sha256": "28e702692315c270500ed0ce3195caecc8ccd5ae15822ab4720af286e659ccd2",
+   "video_sha256": "a3090ef84bef677814189b61a849fdb69234180b1f9d95c40fb84f6f12807f9c",
+   "created_at": "2026-12-24T12:27:03.470541+00:00"
+  },
+  "renderizador": "hyperframes"
  }
 ]
