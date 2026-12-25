@@ -1,7 +1,7 @@
 {
  "fonte": "João Ferreira de Almeida — domínio público (Open Bibles)",
  "aviso": "As explicações são paráfrases editoriais, não tradução nem comentário confessional.",
- "total": 121,
+ "total": 122,
  "carrosseis": [
   {
    "id": "CAR-001",
@@ -6564,6 +6564,60 @@
    "instagram_media_id": null,
    "criado_em": "2026-12-24T12:23:53+00:00",
    "produzido_em": "2026-12-24T12:27:04+00:00"
+  },
+  {
+   "id": "CAR-122",
+   "origem": "reserva",
+   "formato": "D",
+   "referencias": [
+    "PRO-08-10",
+    "PRO-08-13",
+    "PRO-08-24"
+   ],
+   "referencia_exibida": "Provérbios 8",
+   "capitulo": 8,
+   "texto_biblico": "Aceitai antes a minha correção, e não a prata; e o conhecimento, antes do que o ouro escolhido.",
+   "versiculos": [
+    {
+     "referencia": "Provérbios 8:10",
+     "texto": "Aceitai antes a minha correção, e não a prata; e o conhecimento, antes do que o ouro escolhido."
+    },
+    {
+     "referencia": "Provérbios 8:13",
+     "texto": "O temor do Senhor é odiar o mal; a soberba, e a arrogância, e o mau caminho, e a boca perversa, eu os odeio."
+    },
+    {
+     "referencia": "Provérbios 8:24",
+     "texto": "Antes de haver abismos, fui gerada, e antes ainda de haver fontes cheias d'água."
+    }
+   ],
+   "tema": "leitura",
+   "titulo": "Três de Provérbios 8",
+   "gancho": "Três versículos do mesmo capítulo, sem comentário. Só o texto.",
+   "pergunta": "Qual dos três você leva para hoje?",
+   "cta": "Leia Provérbios 8 inteiro hoje.",
+   "rosto": "assets/marca/sabio-rosto.png",
+   "arquivos": [
+    "carrosseis/CAR-122/CAR-122-01.jpg",
+    "carrosseis/CAR-122/CAR-122-02.jpg",
+    "carrosseis/CAR-122/CAR-122-03.jpg",
+    "carrosseis/CAR-122/CAR-122-04.jpg",
+    "carrosseis/CAR-122/CAR-122-05.jpg"
+   ],
+   "sha256": {
+    "carrosseis/CAR-122/CAR-122-01.jpg": "2de6f3248a2753fa13f477f8db8970ceeaf72e452ef0e16c0721ab6abb636d74",
+    "carrosseis/CAR-122/CAR-122-02.jpg": "40eb265ad894038d39e86e959c11cbb7bdb2102bdc382f6f9c02b6dd46fd2a7d",
+    "carrosseis/CAR-122/CAR-122-03.jpg": "5987dc14d07a05750dc3bd6e539be1dab136c11cb6a3fbcb2287435d0da324de",
+    "carrosseis/CAR-122/CAR-122-04.jpg": "98372c940b5843473a4ce56c5452b2af11d2c380940c37b1b9414eac44716782",
+    "carrosseis/CAR-122/CAR-122-05.jpg": "d6733d13a8762f562bba705c977359efb83b0a1bd8a8e195d5bc400c258f24f4"
+   },
+   "status": "aprovado",
+   "aprovado_por": "automatico",
+   "aprovado_em": "2026-12-25T12:13:44+00:00",
+   "publicado_em": null,
+   "instagram_media_id": null,
+   "criado_em": "2026-12-25T12:09:45+00:00",
+   "produzido_em": "2026-12-25T12:13:44+00:00"
   }
  ]
 }

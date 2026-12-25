@@ -4041,5 +4041,43 @@
    "created_at": "2026-12-24T12:27:03.470541+00:00"
   },
   "renderizador": "hyperframes"
+ },
+ {
+  "id": "EP-125",
+  "origem": "reserva",
+  "referencias": [
+   "PRO-17-22"
+  ],
+  "referencia_exibida": "Provérbios 17:22",
+  "texto_biblico": "O coração alegre serve de bom remédio; mas o espírito abatido seca os ossos.",
+  "formato": "C",
+  "tema": "ânimo",
+  "titulo": "O que te faz rir",
+  "gancho": "Quando foi a última vez que você riu de verdade?",
+  "reflexao": "Depois de um dia difícil, seu filho conta uma história engraçada. Você quase nem escuta, porque ainda está preso nas preocupações. Mas aquele instante leve pode aproximar vocês.",
+  "aplicacao": "Reserve alguns minutos para estar presente e compartilhar a alegria. Rir junto não apaga os problemas, mas ajuda a atravessar o dia com companhia.",
+  "cta": "Manda pra quem consegue alegrar um dia difícil.",
+  "cta_tipo": "envio",
+  "arquivo": "reels/EP-125.mp4",
+  "duracao_s": 38.9,
+  "sha256": "de6a6a107c33f4deeb20b54d84fa9cd5717b0f9fcdf1314f801b764f2ebb8415",
+  "status": "aprovado",
+  "aprovado_por": "automatico",
+  "aprovado_em": "2026-12-25T12:13:44+00:00",
+  "prioridade": 50,
+  "publicado_em": null,
+  "instagram_media_id": null,
+  "criado_em": "2026-12-25T12:09:45+00:00",
+  "estilo": "aplicado_v1",
+  "curto": false,
+  "variante_aplicada": 0,
+  "render_receipt": {
+   "version": "cross-channel-2026-10-20-v1",
+   "engine_sha256": "5ca7b190ceb54f60530468bd5835dffbb7d3b500af1cbfa5463624319b1ea297",
+   "editorial_sha256": "29fb364db20c84ad4d5827079e7e9379077138846581eff5311a6c60c11d9a96",
+   "video_sha256": "de6a6a107c33f4deeb20b54d84fa9cd5717b0f9fcdf1314f801b764f2ebb8415",
+   "created_at": "2026-12-25T12:13:43.075211+00:00"
+  },
+  "renderizador": "hyperframes"
  }
 ]
