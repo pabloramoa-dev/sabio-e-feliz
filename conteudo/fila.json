@@ -3375,11 +3375,11 @@
   "cta": "Manda pra quem conquista sem precisar se exibir.",
   "cta_tipo": "envio",
   "arquivo": "reels/EP-107.mp4",
-  "duracao_s": 32.43,
-  "sha256": "ff14a0b4127fbbdf6e8de3e27c95d6d0cd854550d973c7808e13bb0ef06e3680",
+  "duracao_s": 37.07,
+  "sha256": "fbdedc619239e9ca66815c0c4467f9c2ff6713f60aa7e88229c8b52cb32b2ea8",
   "status": "aprovado",
   "aprovado_por": "automatico",
-  "aprovado_em": "2026-11-28T14:12:39+00:00",
+  "aprovado_em": "2026-12-25T16:53:51+00:00",
   "prioridade": 50,
   "publicado_em": null,
   "instagram_media_id": null,
@@ -3389,10 +3389,10 @@
   "variante_aplicada": 1,
   "render_receipt": {
    "version": "cross-channel-2026-10-20-v1",
-   "engine_sha256": "bcb0c3dba29b6a4107b02273b5a494e74551e0457cd6172a36e8e0892b7346b6",
+   "engine_sha256": "5ca7b190ceb54f60530468bd5835dffbb7d3b500af1cbfa5463624319b1ea297",
    "editorial_sha256": "1cac36ac6db898e6d61841c78910eb9defcafe15c3a0f55d1577ddfa36a96dc0",
-   "video_sha256": "ff14a0b4127fbbdf6e8de3e27c95d6d0cd854550d973c7808e13bb0ef06e3680",
-   "created_at": "2026-11-28T14:12:38.106412+00:00"
+   "video_sha256": "fbdedc619239e9ca66815c0c4467f9c2ff6713f60aa7e88229c8b52cb32b2ea8",
+   "created_at": "2026-12-25T16:53:31.255910+00:00"
   },
   "renderizador": "hyperframes"
  },
