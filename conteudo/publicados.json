@@ -4495,7 +4495,18 @@
    "compartilhamentos_por_1000_alcancados": 0.0,
    "coletado_em": "2026-12-23T20:20:40+00:00"
   },
-  "metricas_72h": null
+  "metricas_72h": {
+   "reach": 15,
+   "shares": 0,
+   "saved": 1,
+   "comments": 0,
+   "likes": 1,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 4933,
+   "ig_reels_video_view_total_time": 83867,
+   "compartilhamentos_por_1000_alcancados": 0.0,
+   "coletado_em": "2026-12-25T20:20:46+00:00"
+  }
  },
  {
   "id": "EP-102",
@@ -4529,7 +4540,18 @@
    "compartilhamentos_por_1000_alcancados": 0.0,
    "coletado_em": "2026-12-23T20:20:40+00:00"
   },
-  "metricas_72h": null
+  "metricas_72h": {
+   "reach": 19,
+   "shares": 0,
+   "saved": 1,
+   "comments": 0,
+   "likes": 3,
+   "total_interactions": 4,
+   "ig_reels_avg_watch_time": 4900,
+   "ig_reels_video_view_total_time": 98000,
+   "compartilhamentos_por_1000_alcancados": 0.0,
+   "coletado_em": "2026-12-25T20:20:46+00:00"
+  }
  },
  {
   "id": "EP-103",
@@ -4585,7 +4607,18 @@
    "codec_video": "h264",
    "codec_audio": "aac"
   },
-  "metricas_24h": null,
+  "metricas_24h": {
+   "reach": 1,
+   "shares": 0,
+   "saved": 0,
+   "comments": 0,
+   "likes": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 5227,
+   "ig_reels_video_view_total_time": 5227,
+   "compartilhamentos_por_1000_alcancados": 0.0,
+   "coletado_em": "2026-12-25T20:20:47+00:00"
+  },
   "metricas_72h": null
  },
  {
