@@ -4643,5 +4643,28 @@
   },
   "metricas_24h": null,
   "metricas_72h": null
+ },
+ {
+  "id": "EP-106",
+  "referencia": "Provérbios 19:11",
+  "titulo": "O print que você guardou",
+  "formato": "A",
+  "arquivo": "reels/EP-106.mp4",
+  "sha256": "d2c49414aaaaec4830c55804296a0b845f587ebd9794aa31d12a5c2e6b08f320",
+  "url_video": "https://raw.githubusercontent.com/pabloramoa-dev/sabio-e-feliz/main/reels/EP-106.mp4",
+  "instagram_media_id": "18364194751169953",
+  "publicado_em": "2026-12-26T17:20:41+00:00",
+  "commit": "dbe801e36e35caa48ed5c7d4c3e5883b4049eb0f",
+  "execucao": "51981548820",
+  "tecnico": {
+   "duracao_s": 39.97,
+   "resolucao": "1080x1920",
+   "fps": "30/1",
+   "tamanho_mb": 28.47,
+   "codec_video": "h264",
+   "codec_audio": "aac"
+  },
+  "metricas_24h": null,
+  "metricas_72h": null
  }
 ]
