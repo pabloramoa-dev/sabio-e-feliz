@@ -3373,10 +3373,66 @@
         "comments": 0,
         "shares_per_1000_reached": 0.0
       }
+    },
+    {
+      "media_id": "18007603053011924",
+      "window": "24h",
+      "age_hours": 25.05,
+      "collected_at": "2026-12-26T19:25:22.884156+00:00",
+      "metrics": {
+        "reach": 45,
+        "shares": 0,
+        "saved": 0,
+        "likes": 7,
+        "comments": 0,
+        "shares_per_1000_reached": 0.0
+      }
+    },
+    {
+      "media_id": "18141748768708357",
+      "window": "24h",
+      "age_hours": 42.41,
+      "collected_at": "2026-12-26T19:25:22.884156+00:00",
+      "metrics": {
+        "reach": 0,
+        "shares": 0,
+        "saved": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares_per_1000_reached": null
+      }
+    },
+    {
+      "media_id": "17964569955335123",
+      "window": "72h",
+      "age_hours": 72.64,
+      "collected_at": "2026-12-26T19:25:22.884156+00:00",
+      "metrics": {
+        "reach": 0,
+        "shares": 0,
+        "saved": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares_per_1000_reached": null
+      }
+    },
+    {
+      "media_id": "18142892599637298",
+      "window": "72h",
+      "age_hours": 90.49,
+      "collected_at": "2026-12-26T19:25:22.884156+00:00",
+      "metrics": {
+        "reach": 1,
+        "shares": 0,
+        "saved": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares_per_1000_reached": 0.0
+      }
     }
   ],
   "status": "ok",
   "errors": [],
-  "updated_at": "2026-12-25T20:34:28.697648+00:00",
+  "updated_at": "2026-12-26T19:25:22.884156+00:00",
   "account": "sabioefeliz"
 }
