@@ -4079,5 +4079,43 @@
    "created_at": "2026-12-25T12:13:43.075211+00:00"
   },
   "renderizador": "hyperframes"
+ },
+ {
+  "id": "EP-126",
+  "origem": "reserva",
+  "referencias": [
+   "PRO-24-16"
+  ],
+  "referencia_exibida": "Provérbios 24:16",
+  "texto_biblico": "Porque sete vezes cai o justo, e se levanta; mas os ímpios são derribados pela calamidade.",
+  "formato": "C",
+  "tema": "disciplina",
+  "titulo": "Cair não é o fim",
+  "gancho": "Você desistiu de alguma coisa depois de errar uma vez?",
+  "reflexao": "Você começou a estudar, errou numa prova e pensou em desistir. O resultado frustrou, mas um tropeço não conta toda a sua história nem define o que vem depois.",
+  "aplicacao": "Revise o que errou, peça orientação e escolha um assunto para estudar novamente. Recomeçar com um passo possível é uma forma de perseverança.",
+  "cta": "Manda pra quem está tentando recomeçar.",
+  "cta_tipo": "envio",
+  "arquivo": "reels/EP-126.mp4",
+  "duracao_s": 37.13,
+  "sha256": "9123d4ae3c71a63183890f6342a7742e6d6c4effd94a287b8359c70cbb8501ab",
+  "status": "aprovado",
+  "aprovado_por": "automatico",
+  "aprovado_em": "2026-12-26T11:44:13+00:00",
+  "prioridade": 50,
+  "publicado_em": null,
+  "instagram_media_id": null,
+  "criado_em": "2026-12-26T11:40:38+00:00",
+  "estilo": "aplicado_v1",
+  "curto": false,
+  "variante_aplicada": 0,
+  "render_receipt": {
+   "version": "cross-channel-2026-10-20-v1",
+   "engine_sha256": "5ca7b190ceb54f60530468bd5835dffbb7d3b500af1cbfa5463624319b1ea297",
+   "editorial_sha256": "e54fa97e4eace297213924bbaa0b7431eef517926ff7c101992cc29ed8869f1d",
+   "video_sha256": "9123d4ae3c71a63183890f6342a7742e6d6c4effd94a287b8359c70cbb8501ab",
+   "created_at": "2026-12-26T11:44:12.621047+00:00"
+  },
+  "renderizador": "hyperframes"
  }
 ]

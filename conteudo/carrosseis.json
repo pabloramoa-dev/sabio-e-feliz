@@ -1,7 +1,7 @@
 {
  "fonte": "João Ferreira de Almeida — domínio público (Open Bibles)",
  "aviso": "As explicações são paráfrases editoriais, não tradução nem comentário confessional.",
- "total": 122,
+ "total": 123,
  "carrosseis": [
   {
    "id": "CAR-001",
@@ -6618,6 +6618,60 @@
    "instagram_media_id": null,
    "criado_em": "2026-12-25T12:09:45+00:00",
    "produzido_em": "2026-12-25T12:13:44+00:00"
+  },
+  {
+   "id": "CAR-123",
+   "origem": "reserva",
+   "formato": "D",
+   "referencias": [
+    "PRO-24-07",
+    "PRO-24-09",
+    "PRO-24-14"
+   ],
+   "referencia_exibida": "Provérbios 24",
+   "capitulo": 24,
+   "texto_biblico": "A sabedoria é alta demais para o insensato; ele não abre a sua boca na porta.",
+   "versiculos": [
+    {
+     "referencia": "Provérbios 24:7",
+     "texto": "A sabedoria é alta demais para o insensato; ele não abre a sua boca na porta."
+    },
+    {
+     "referencia": "Provérbios 24:9",
+     "texto": "O desígnio do insensato é pecado; e abominável aos homens é o escarnecedor."
+    },
+    {
+     "referencia": "Provérbios 24:14",
+     "texto": "Sabe que é assim a sabedoria para a tua alma: se a achares, haverá para ti recompensa, e não será malograda a tua esperança."
+    }
+   ],
+   "tema": "leitura",
+   "titulo": "Três de Provérbios 24",
+   "gancho": "Três versículos do mesmo capítulo, sem comentário. Só o texto.",
+   "pergunta": "Qual dos três você leva para hoje?",
+   "cta": "Leia Provérbios 24 inteiro hoje.",
+   "rosto": "assets/marca/sabio-rosto.png",
+   "arquivos": [
+    "carrosseis/CAR-123/CAR-123-01.jpg",
+    "carrosseis/CAR-123/CAR-123-02.jpg",
+    "carrosseis/CAR-123/CAR-123-03.jpg",
+    "carrosseis/CAR-123/CAR-123-04.jpg",
+    "carrosseis/CAR-123/CAR-123-05.jpg"
+   ],
+   "sha256": {
+    "carrosseis/CAR-123/CAR-123-01.jpg": "c0d712d630f0cdff90373cf5b9d8dce4b7830d413687bbd942624c189befa314",
+    "carrosseis/CAR-123/CAR-123-02.jpg": "b659dee01d30db4bfd1aa22740ede3d218927d480419398415e2c929d5512429",
+    "carrosseis/CAR-123/CAR-123-03.jpg": "6858d4bd4ee07a907077e730a7b1764a16195215a310b0b75eeac8157df0c126",
+    "carrosseis/CAR-123/CAR-123-04.jpg": "587077a415309bd5682f8ded46c6555c1689fcf88e68215738b772a2421d177d",
+    "carrosseis/CAR-123/CAR-123-05.jpg": "e28f8a187dabc4cc7a236492c31f4c04bb79cdd14777e0858739760c7a689d68"
+   },
+   "status": "aprovado",
+   "aprovado_por": "automatico",
+   "aprovado_em": "2026-12-26T11:44:13+00:00",
+   "publicado_em": null,
+   "instagram_media_id": null,
+   "criado_em": "2026-12-26T11:40:38+00:00",
+   "produzido_em": "2026-12-26T11:44:13+00:00"
   }
  ]
 }
