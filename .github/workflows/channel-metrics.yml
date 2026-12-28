@@ -1,7 +1,7 @@
 name: Métricas confirmadas de 24h e 72h
 on:
-  schedule:
-    - cron: '17 15 * * *'
+  # PAUSADO 2026-12-28: schedule:
+  # PAUSADO 2026-12-28: - cron: '17 15 * * *'
   workflow_dispatch:
 permissions:
   contents: write

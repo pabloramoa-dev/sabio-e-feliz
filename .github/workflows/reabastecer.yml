@@ -9,8 +9,8 @@ name: Reabastecer o canal (piloto automático)
 # O carrossel da tarde não muda.
 
 on:
-  schedule:
-    - cron: "15 5 * * *"    # todos os dias, 02:15 em Brasília
+  # PAUSADO 2026-12-28: schedule:
+  # PAUSADO 2026-12-28: - cron: "15 5 * * *"    # todos os dias, 02:15 em Brasília
   push:
     branches: [main]
     paths:

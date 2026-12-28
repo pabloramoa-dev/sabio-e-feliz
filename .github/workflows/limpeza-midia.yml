@@ -1,7 +1,7 @@
 name: Limpeza confirmada de Reels (cinco dias)
 on:
-  schedule:
-    - cron: "10 8 * * *"
+  # PAUSADO 2026-12-28: schedule:
+  # PAUSADO 2026-12-28: - cron: "10 8 * * *"
   workflow_dispatch:
     inputs:
       aplicar:

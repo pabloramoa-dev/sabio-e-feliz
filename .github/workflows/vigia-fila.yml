@@ -4,8 +4,8 @@ name: Vigia da fila
 # reserva de Reels OU de carrosséis aprovados está acabando e abre uma issue.
 
 on:
-  schedule:
-    - cron: "30 9 * * *"    # todos os dias, 06:30 em Brasília
+  # PAUSADO 2026-12-28: schedule:
+  # PAUSADO 2026-12-28: - cron: "30 9 * * *"    # todos os dias, 06:30 em Brasília
   workflow_dispatch:
 
 permissions:

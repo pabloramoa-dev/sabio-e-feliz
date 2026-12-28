@@ -5,8 +5,8 @@ name: Renovar a credencial do Instagram
 # também tem que ser automática.
 
 on:
-  schedule:
-    - cron: "0 8 * * 1"     # segunda-feira, 05:00 em Brasília
+  # PAUSADO 2026-12-28: schedule:
+  # PAUSADO 2026-12-28: - cron: "0 8 * * 1"     # segunda-feira, 05:00 em Brasília
   workflow_dispatch:
     inputs:
       so_conferir:
